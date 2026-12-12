@@ -1,5 +1,23 @@
 // Keyed by stable study ID so curation order can change independently.
 export const cues = {
+ 'business-operations':'Filter by Review and select an order to inspect the record alongside the table.',
+ 'business-casework':'Change the selected case and compare the conversation with the customer details.',
+ 'business-board':'Move a task and check how the source and destination columns change.',
+ 'business-report':'Compare the main performance figure with the supporting priorities and trend.',
+ 'business-fonts':'Switch fonts and compare the same headings, paragraphs and figures.',
+ humanizer:'Compare the original copy with the rewrite and look for specific details replacing generic claims.',
+ 'colour-themes':'Switch dark palettes, change the accent set and inspect the export.',
+ 'liquid-glass':'Drag the toolbar across the lettering. Watch the stripes bend along its rim.',
+ dither:'Compare the two inks in the highlight and the deep shadow on the sphere.',
+ 'm3-expressive':'Press the buttons and switch segments to see the corners change shape.',
+ 'variable-type':'Sweep across the headline and watch the nearest letters gain weight.',
+ 'grain-gradient':'Compare smooth and grainy areas, then inspect the exported SVG.',
+ 'contrast-scale':'Change the hue and compare the contrast targets across all ten steps.',
+ 'swiss-poster':'Cycle through the three layouts and trace the alignment against the grid.',
+ 'riso-poster':'Inspect the overlapping inks and the edges where the two print layers drift apart.',
+ 'flow-field':'Change the seed and follow how the curves gather and separate.',
+ 'truchet-pattern':'Trace a path through adjacent tiles as their rotations change.',
+ 'annotated-chart':'Match the claim in the title to the highlighted line and its direct label.',
  'liquid-metal':'Sweep across the silver ridges. Watch the highlights curve around the pointer.',
  'particle-type':'Pass through the letters and move away. Each dot springs back into place.',
  'holo-card':'Trace the corners of the pass. Look for the foil reflection moving against the tilt.',
@@ -118,6 +136,9 @@ const labs = {
  su:'interactions',am:'interactions',tx:'transition-studies'
 };
 function demoURL(effect){
+ if(effect.startsWith('st-'))return 'studies/'+effect.slice(3)+'.html';
+ if(effect.startsWith('biz-'))return 'business-preview.html?demo='+effect.slice(4);
+ if(effect==='colour-themes')return 'colour-themes.html';
  const prefix=effect.split('-')[0];
  if(labs[prefix])return labs[prefix]+'.html?'+(prefix==='sk'?'mode':'demo')+'='+(['su','am','tx'].includes(prefix)?effect:effect.slice(3));
  return {journey:'journey.html',icons:'icons.html',drawer:'drawer.html','neuro-noise':'neuro-noise.html',

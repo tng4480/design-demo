@@ -1636,6 +1636,459 @@
           "url": "https://motion-primitives.com/docs/text-effect"
         }
       ]
+    },
+    {
+      "id": "carbon-business",
+      "name": "IBM Carbon Design System",
+      "url": "https://carbondesignsystem.com/",
+      "github": "https://github.com/carbon-design-system/carbon",
+      "framework": "Design system / React and web components",
+      "license": "Apache 2.0; local study is original",
+      "bestFor": "Enterprise data tables, filtering and information-rich dashboards",
+      "caveat": "Local work is inspired by the documented patterns and does not use Carbon components.",
+      "install": "See Carbon component documentation",
+      "demos": [
+        {
+          "name": "Data table",
+          "url": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines"
+        }
+      ]
+    },
+    {
+      "id": "cloudscape-business",
+      "name": "Cloudscape Design System",
+      "url": "https://cloudscape.design/",
+      "github": "https://github.com/cloudscape-design",
+      "framework": "Design system / React",
+      "license": "Apache 2.0; local study is original",
+      "bestFor": "Resource lists and contextual detail panels",
+      "caveat": "Local work is an independent study, not a Cloudscape component.",
+      "install": "See Cloudscape documentation",
+      "demos": [
+        {
+          "name": "Resource views",
+          "url": "https://cloudscape.design/patterns/resource-management/view/"
+        }
+      ]
+    },
+    {
+      "id": "atlassian-business",
+      "name": "Atlassian Design System",
+      "url": "https://atlassian.design/",
+      "framework": "Design system / React",
+      "license": "See individual package terms; local study is original",
+      "bestFor": "Project collaboration and contextual navigation",
+      "caveat": "The study is an independent board, not an Atlassian implementation.",
+      "install": "See Atlassian Design System",
+      "demos": [
+        {
+          "name": "Panels",
+          "url": "https://atlassian.design/components/panel/usage"
+        }
+      ]
+    },
+    {
+      "id": "google-fonts-business",
+      "name": "Google Fonts",
+      "url": "https://fonts.google.com/",
+      "framework": "Web fonts",
+      "license": "Font licenses vary by family; inspect the chosen family",
+      "bestFor": "Comparing readable typefaces and pairings",
+      "caveat": "Font loading depends on Google Fonts; fallbacks are provided.",
+      "install": "Use the chosen font family CSS",
+      "demos": [
+        {
+          "name": "Font catalog",
+          "url": "https://fonts.google.com/"
+        }
+      ]
+    },
+    {
+      "id": "humanizer",
+      "name": "Humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "github": "https://github.com/blader/humanizer",
+      "framework": "Agent skill / Markdown instructions",
+      "license": "MIT",
+      "bestFor": "Editing generic or inflated writing while preserving meaning",
+      "caveat": "The preview is a fixed example, not an AI-powered editor. The project-local skill guides agents working in this repository.",
+      "install": "Read .agents/skills/humanizer/SKILL.md in the design-demo repository",
+      "demos": [
+        {
+          "name": "Humanizer skill on GitHub",
+          "url": "https://github.com/blader/humanizer"
+        }
+      ]
+    },
+    {
+      "id": "atlas-colours",
+      "name": "Atlas colour themes",
+      "url": "https://tng4480.github.io/design-demo/colour-themes.html",
+      "framework": "HTML / CSS custom properties / JSON",
+      "license": "Original study; Graphite colours supplied by the user",
+      "bestFor": "Compare complete dark palettes, accent pairings and semantic colour roles",
+      "caveat": "Contrast checks cover selected pairs. Disabled text is for inactive controls only.",
+      "install": "Use colour-themes.json or export the selected CSS tokens",
+      "demos": [
+        {
+          "name": "Colour theme study",
+          "url": "https://tng4480.github.io/design-demo/colour-themes.html"
+        }
+      ]
+    },
+    {
+      "id": "view-transitions-api",
+      "name": "View Transitions API",
+      "url": "https://developer.chrome.com/docs/web-platform/view-transitions",
+      "framework": "Native browser API (CSS + JS)",
+      "license": "Web platform feature; no licence needed",
+      "bestFor": "List-to-detail morphs and page transitions without a library",
+      "caveat": "Same-document transitions are Baseline since October 2025; cross-document transitions are Chromium and Safari 18.2+ only.",
+      "install": "No install: document.startViewTransition()",
+      "demos": [
+        {
+          "name": "web.dev Baseline note",
+          "url": "https://web.dev/blog/same-document-view-transitions-are-now-baseline-newly-available"
+        }
+      ]
+    },
+    {
+      "id": "css-scroll-driven",
+      "name": "CSS scroll-driven animations",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations",
+      "framework": "Native CSS",
+      "license": "Web platform feature; no licence needed",
+      "bestFor": "Reading progress, reveals and parallax without scroll listeners",
+      "caveat": "Chromium and Safari 26; check Firefox before relying on it. Always wrap in @supports.",
+      "install": "No install: animation-timeline: scroll() / view()",
+      "demos": [
+        {
+          "name": "MDN guide",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations"
+        }
+      ]
+    },
+    {
+      "id": "liquid-glass-svg",
+      "name": "liquid-glass (nikdelvin)",
+      "url": "https://github.com/nikdelvin/liquid-glass",
+      "github": "https://github.com/nikdelvin/liquid-glass",
+      "framework": "CSS + SVG filters",
+      "license": "MIT",
+      "bestFor": "Apple Liquid Glass-style refraction with no WebGL",
+      "caveat": "backdrop-filter:url() refracts in Chromium; Safari falls back to blur. For WebGL refraction see liquidGL.",
+      "install": "Copy the SVG filter and CSS",
+      "githubStarsApprox": "0.1k",
+      "demos": [
+        {
+          "name": "liquidGL (WebGL alternative)",
+          "url": "https://github.com/naughtyduk/liquidGL"
+        }
+      ]
+    },
+    {
+      "id": "m3e",
+      "name": "M3E (Material 3 Expressive web components)",
+      "url": "https://matraic.github.io/m3e",
+      "github": "https://github.com/matraic/m3e",
+      "framework": "Lit web components",
+      "license": "MIT; community project, not affiliated with Google",
+      "bestFor": "Material 3 Expressive shapes, motion and components on the web",
+      "caveat": "Google has no official Expressive web library; Material trademarks belong to Google.",
+      "install": "npm install @m3e/web",
+      "githubStarsApprox": "0.3k",
+      "demos": [
+        {
+          "name": "Docs",
+          "url": "https://matraic.github.io/m3e"
+        }
+      ]
+    },
+    {
+      "id": "fancy-components",
+      "name": "Fancy Components",
+      "url": "https://fancycomponents.dev",
+      "github": "https://github.com/danielpetho/fancy",
+      "framework": "React + Tailwind + Motion",
+      "license": "MIT",
+      "bestFor": "Playful text effects and micro-interactions",
+      "caveat": "React only; copy components individually.",
+      "install": "Copy from fancycomponents.dev",
+      "githubStarsApprox": "3.3k",
+      "demos": [
+        {
+          "name": "Components",
+          "url": "https://fancycomponents.dev"
+        }
+      ]
+    },
+    {
+      "id": "fffuel",
+      "name": "fffuel",
+      "url": "https://fffuel.co",
+      "framework": "Browser SVG generators",
+      "license": "Free tools; check the site's terms for each asset",
+      "bestFor": "Grain, gradients, blobs, patterns and textures as SVG",
+      "caveat": "Hosted tools, no code library.",
+      "install": "Use in the browser and export SVG",
+      "demos": [
+        {
+          "name": "All generators",
+          "url": "https://fffuel.co"
+        }
+      ]
+    },
+    {
+      "id": "adobe-leonardo",
+      "name": "Adobe Leonardo",
+      "url": "https://leonardocolor.io",
+      "github": "https://github.com/adobe/leonardo",
+      "framework": "JS library + web app",
+      "license": "Apache-2.0",
+      "bestFor": "Contrast-first, accessible colour scales and themes",
+      "caveat": "Targets WCAG 2 contrast; check APCA separately if you use it.",
+      "install": "npm install @adobe/leonardo-contrast-colors",
+      "githubStarsApprox": "2.2k",
+      "demos": [
+        {
+          "name": "Theme builder",
+          "url": "https://leonardocolor.io"
+        }
+      ]
+    },
+    {
+      "id": "rive",
+      "name": "Rive",
+      "url": "https://rive.app",
+      "github": "https://github.com/rive-app/rive-wasm",
+      "framework": "Editor + runtimes (web canvas/WebGL, React, mobile)",
+      "license": "Web runtime MIT; editor is a hosted product",
+      "bestFor": "Interactive vector animation driven by state machines",
+      "caveat": "Needs .riv files made in the Rive editor, so no local study here. Name the state machine explicitly in code.",
+      "install": "npm install @rive-app/canvas",
+      "demos": [
+        {
+          "name": "State machines (web)",
+          "url": "https://rive.app/docs/runtimes/web/state-machines"
+        }
+      ]
+    },
+    {
+      "id": "unicorn-studio",
+      "name": "Unicorn Studio",
+      "url": "https://unicorn.studio",
+      "framework": "No-code WebGL editor + embed SDK",
+      "license": "Commercial; the free plan prohibits commercial use",
+      "bestFor": "Designer-built shader heroes and effects without writing GLSL",
+      "caveat": "Scenes live in an account, so no local study here. Check plan terms before client work.",
+      "install": "Embed SDK from the editor",
+      "demos": [
+        {
+          "name": "Docs",
+          "url": "https://unicorn.studio/docs"
+        }
+      ]
+    },
+    {
+      "id": "lucide",
+      "name": "Lucide",
+      "url": "https://lucide.dev",
+      "github": "https://github.com/lucide-icons/lucide",
+      "framework": "SVG icons, packages for most frameworks",
+      "license": "ISC",
+      "bestFor": "The default stroke icon set for product UI",
+      "caveat": "One stroke style; use Phosphor when you need weights.",
+      "install": "npm install lucide",
+      "githubStarsApprox": "25.8k",
+      "demos": [
+        {
+          "name": "Icon search",
+          "url": "https://lucide.dev/icons"
+        }
+      ]
+    },
+    {
+      "id": "phosphor",
+      "name": "Phosphor Icons",
+      "url": "https://phosphoricons.com",
+      "github": "https://github.com/phosphor-icons/homepage",
+      "framework": "SVG icons, React/Vue/web packages",
+      "license": "MIT",
+      "bestFor": "Icons in six weights (thin to duotone) for expressive interfaces",
+      "caveat": "Pick one weight per interface.",
+      "install": "npm install @phosphor-icons/web",
+      "demos": [
+        {
+          "name": "Icon search",
+          "url": "https://phosphoricons.com"
+        }
+      ]
+    },
+    {
+      "id": "recent-design",
+      "name": "Recent (formerly Godly)",
+      "url": "https://recent.design",
+      "framework": "Inspiration gallery",
+      "license": "Inspiration only",
+      "bestFor": "Current, ambitious web design examples",
+      "caveat": "godly.website redirects here. Look, do not copy.",
+      "install": "Browse",
+      "demos": [
+        {
+          "name": "Gallery",
+          "url": "https://recent.design"
+        }
+      ]
+    },
+    {
+      "id": "mobbin",
+      "name": "Mobbin",
+      "url": "https://mobbin.com",
+      "framework": "UI pattern library (screens and flows)",
+      "license": "Commercial service",
+      "bestFor": "Real app flows: onboarding, settings, checkout, paywalls",
+      "caveat": "Paid tiers; screenshots belong to the apps shown.",
+      "install": "Browse",
+      "demos": [
+        {
+          "name": "Library",
+          "url": "https://mobbin.com"
+        }
+      ]
+    },
+    {
+      "id": "refero",
+      "name": "Refero",
+      "url": "https://refero.design",
+      "framework": "UI reference library",
+      "license": "Commercial service",
+      "bestFor": "Searchable web app screens and components",
+      "caveat": "Paid tiers.",
+      "install": "Browse",
+      "demos": [
+        {
+          "name": "Library",
+          "url": "https://refero.design"
+        }
+      ]
+    },
+    {
+      "id": "land-book",
+      "name": "Land-book",
+      "url": "https://land-book.com",
+      "framework": "Landing page gallery",
+      "license": "Inspiration only",
+      "bestFor": "Curated landing pages by industry and style",
+      "caveat": "Look, do not copy.",
+      "install": "Browse",
+      "demos": [
+        {
+          "name": "Gallery",
+          "url": "https://land-book.com"
+        }
+      ]
+    },
+    {
+      "id": "observable-plot",
+      "name": "Observable Plot",
+      "url": "https://observablehq.com/plot",
+      "github": "https://github.com/observablehq/plot",
+      "framework": "JavaScript charting (grammar of graphics)",
+      "license": "ISC",
+      "bestFor": "Clear explanatory and exploratory charts in very little code",
+      "caveat": "Styling defaults are plain; apply your tokens and direct labels.",
+      "install": "npm install @observablehq/plot",
+      "githubStarsApprox": "5.4k",
+      "demos": [
+        {
+          "name": "Gallery",
+          "url": "https://observablehq.com/@observablehq/plot-gallery"
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "name": "D3",
+      "url": "https://d3js.org",
+      "github": "https://github.com/d3/d3",
+      "framework": "JavaScript data visualisation toolkit",
+      "license": "ISC",
+      "bestFor": "Bespoke charts, maps and diagrams with full control",
+      "caveat": "Low level; use Plot first for standard charts.",
+      "install": "npm install d3",
+      "demos": [
+        {
+          "name": "Examples",
+          "url": "https://observablehq.com/@d3/gallery"
+        }
+      ]
+    },
+    {
+      "id": "reveal-js",
+      "name": "reveal.js",
+      "url": "https://revealjs.com",
+      "github": "https://github.com/hakimel/reveal.js",
+      "framework": "HTML presentation framework",
+      "license": "MIT",
+      "bestFor": "Slide decks as web pages with notes, fragments and PDF export",
+      "caveat": "Default themes look dated; bring your own type and tokens.",
+      "install": "npm install reveal.js",
+      "demos": [
+        {
+          "name": "Demo deck",
+          "url": "https://revealjs.com/demo"
+        }
+      ]
+    },
+    {
+      "id": "satori",
+      "name": "Satori",
+      "url": "https://github.com/vercel/satori",
+      "github": "https://github.com/vercel/satori",
+      "framework": "HTML/CSS (JSX) to SVG renderer",
+      "license": "MPL-2.0",
+      "bestFor": "Generating Open Graph images per page at build or request time",
+      "caveat": "Supports a subset of CSS (flexbox only); fonts must be passed in.",
+      "install": "npm install satori",
+      "githubStarsApprox": "14.2k",
+      "demos": [
+        {
+          "name": "Playground",
+          "url": "https://og-playground.vercel.app"
+        }
+      ]
+    },
+    {
+      "id": "flow-fields-essay",
+      "name": "Tyler Hobbs: Flow Fields",
+      "url": "https://tylerxhobbs.com/words/flow-fields",
+      "framework": "Essay (generative art technique)",
+      "license": "Reading reference",
+      "bestFor": "Understanding and tuning flow-field generative art",
+      "caveat": "Technique reference; the artworks are the artist's.",
+      "install": "Read",
+      "demos": [
+        {
+          "name": "Essay",
+          "url": "https://tylerxhobbs.com/words/flow-fields"
+        }
+      ]
+    },
+    {
+      "id": "riso-inks",
+      "name": "Stencil Wiki: Riso ink colours",
+      "url": "https://www.stencil.wiki/colors",
+      "framework": "Reference list of Risograph inks",
+      "license": "Reference",
+      "bestFor": "Screen approximations (hex) of real Riso inks for two- and three-colour designs",
+      "caveat": "Hex values are approximate; ask your printer which inks they stock.",
+      "install": "Look up",
+      "demos": [
+        {
+          "name": "Colours",
+          "url": "https://www.stencil.wiki/colors"
+        }
+      ]
     }
   ],
   "styles": [
@@ -1838,6 +2291,116 @@
       "stack": "CSS / Tailwind",
       "use": "Creator products and opinionated interfaces",
       "watch": "Hard shadows and thick borders need consistent hierarchy."
+    },
+    {
+      "id": "business-operations",
+      "name": "Operational enterprise",
+      "description": "A compact table-first workspace for monitoring and filtering records.",
+      "source": "carbon-business",
+      "effort": "Medium",
+      "stack": "IBM Plex Sans / data table",
+      "use": "High-volume operational work",
+      "watch": "Density requires clear hierarchy and keyboard-accessible controls."
+    },
+    {
+      "id": "business-casework",
+      "name": "Casework and service",
+      "description": "A three-pane inbox for conversation, context and next steps.",
+      "source": "cloudscape-business",
+      "effort": "Medium",
+      "stack": "Source Sans 3 / split view",
+      "use": "Support and partner communications",
+      "watch": "Keep the selected item and its details in sync."
+    },
+    {
+      "id": "business-board",
+      "name": "Collaborative workspace",
+      "description": "A project board organised by work stage and ownership.",
+      "source": "atlassian-business",
+      "effort": "Medium",
+      "stack": "Work Sans / board",
+      "use": "Team projects and handoffs",
+      "watch": "Provide a list view and keyboard-accessible alternatives in production."
+    },
+    {
+      "id": "business-report",
+      "name": "Editorial business reporting",
+      "description": "A report-led overview with an editorial hierarchy and restrained metrics.",
+      "source": "carbon-business",
+      "effort": "Medium",
+      "stack": "Source Serif 4 / DM Sans",
+      "use": "Executive reviews and reporting",
+      "watch": "Use the same period and definitions across all metrics."
+    },
+    {
+      "id": "liquid-glass",
+      "name": "Liquid glass",
+      "description": "Glass that bends what is behind it.",
+      "source": "liquid-glass-svg",
+      "effort": "Medium",
+      "stack": "SVG filters / WebGL",
+      "use": "One floating control over rich imagery",
+      "watch": "Refraction is Chromium-only in CSS; keep text short and high-contrast."
+    },
+    {
+      "id": "dithering",
+      "name": "Dithering",
+      "description": "Two inks, ordered dots, retro-tech texture.",
+      "source": "paper-shaders",
+      "effort": "Medium",
+      "stack": "Canvas 2D / WebGL shader",
+      "use": "Developer and AI brand moments, heroes",
+      "watch": "One per page; pause offscreen."
+    },
+    {
+      "id": "expressive",
+      "name": "Material expressive",
+      "description": "Shapes that change with state, springy motion.",
+      "source": "m3e",
+      "effort": "Low",
+      "stack": "CSS (border-radius, linear() springs)",
+      "use": "Consumer apps and Android-adjacent products",
+      "watch": "Seed colours from the brand, not Material's baseline violet."
+    },
+    {
+      "id": "typographic-poster",
+      "name": "Typographic poster",
+      "description": "Grid, scale and one colour do all the work.",
+      "source": "google-fonts-business",
+      "effort": "Low",
+      "stack": "SVG",
+      "use": "Event posters, covers, announcement images",
+      "watch": "Export text as outlines or ship the font."
+    },
+    {
+      "id": "risograph",
+      "name": "Risograph",
+      "description": "Flat inks that multiply, drift and grain.",
+      "source": "riso-inks",
+      "effort": "Low",
+      "stack": "SVG blend modes + noise",
+      "use": "Zines, gig posters, indie brands",
+      "watch": "Build per ink layer so it can really be printed."
+    },
+    {
+      "id": "generative",
+      "name": "Generative art",
+      "description": "Seeded systems that draw unique artworks.",
+      "source": "flow-fields-essay",
+      "effort": "Medium",
+      "stack": "Canvas / SVG",
+      "use": "Covers, packaging, brand textures, editions",
+      "watch": "Palette and density decide quality; store the seed."
+    },
+    {
+      "id": "data-graphics",
+      "name": "Data graphics",
+      "description": "Charts that make one point clearly.",
+      "source": "observable-plot",
+      "effort": "Medium",
+      "stack": "SVG / Observable Plot / D3",
+      "use": "Reports, articles, slides, dashboards",
+      "watch": "Title states the finding; direct labels; one highlight colour."
     }
   ],
   "demos": [
@@ -3614,6 +4177,132 @@
       "cue": "Compare the shared edge of the two images as they travel horizontally."
     },
     {
+      "id": "business-operations",
+      "title": "Operational enterprise",
+      "effect": "biz-operations",
+      "source": "carbon-business",
+      "category": "Styles",
+      "style": "business-operations",
+      "effort": "Medium",
+      "summary": "Filter a dense order table and inspect a selected record.",
+      "use": "Operations and transaction-heavy products",
+      "watch": "Original HTML/CSS study informed by Carbon data tables. IBM Plex Sans.",
+      "order": 101,
+      "kind": "Original study",
+      "official": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines",
+      "url": "index.html?study=business-operations",
+      "cue": "Filter by Review and select an order to inspect the record alongside the table.",
+      "lab": "business-preview.html?demo=operations"
+    },
+    {
+      "id": "business-casework",
+      "title": "Casework and service",
+      "effect": "biz-casework",
+      "source": "cloudscape-business",
+      "category": "Styles",
+      "style": "business-casework",
+      "effort": "Medium",
+      "summary": "Select a case to view the conversation and its context.",
+      "use": "Support, partner communications and case handling",
+      "watch": "Original split-view study informed by Cloudscape resource views. Source Sans 3.",
+      "order": 102,
+      "kind": "Original study",
+      "official": "https://cloudscape.design/patterns/resource-management/view/",
+      "url": "index.html?study=business-casework",
+      "cue": "Change the selected case and compare the conversation with the customer details.",
+      "lab": "business-preview.html?demo=casework"
+    },
+    {
+      "id": "business-board",
+      "title": "Collaborative workspace",
+      "effect": "biz-board",
+      "source": "atlassian-business",
+      "category": "Styles",
+      "style": "business-board",
+      "effort": "Medium",
+      "summary": "Move a task across a three-column project board.",
+      "use": "Team coordination and project delivery",
+      "watch": "Original board study informed by Atlassian collaboration patterns. Work Sans.",
+      "order": 103,
+      "kind": "Original study",
+      "official": "https://atlassian.design/components/panel/usage",
+      "url": "index.html?study=business-board",
+      "cue": "Move a task and check how the source and destination columns change.",
+      "lab": "business-preview.html?demo=board"
+    },
+    {
+      "id": "business-report",
+      "title": "Editorial business reporting",
+      "effect": "biz-report",
+      "source": "carbon-business",
+      "category": "Styles",
+      "style": "business-report",
+      "effort": "Medium",
+      "summary": "Review a prominent performance measure alongside priorities.",
+      "use": "Executive reporting and advisory products",
+      "watch": "Original editorial study informed by Carbon dashboard guidance. Source Serif 4 and DM Sans.",
+      "order": 104,
+      "kind": "Original study",
+      "official": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines",
+      "url": "index.html?study=business-report",
+      "cue": "Compare the main performance figure with the supporting priorities and trend.",
+      "lab": "business-preview.html?demo=report"
+    },
+    {
+      "id": "business-fonts",
+      "title": "Business typography",
+      "effect": "biz-fonts",
+      "source": "google-fonts-business",
+      "category": "Styles",
+      "style": "",
+      "effort": "Medium",
+      "summary": "Compare seven typefaces on headings, body copy and numerals.",
+      "use": "Select typography for product and editorial interfaces",
+      "watch": "Web fonts load from Google Fonts when available. Check each family licence and language coverage.",
+      "order": 105,
+      "kind": "Original study",
+      "official": "https://fonts.google.com/",
+      "url": "index.html?study=business-fonts",
+      "cue": "Switch fonts and compare the same headings, paragraphs and figures.",
+      "lab": "business-preview.html?demo=fonts"
+    },
+    {
+      "id": "humanizer",
+      "title": "Humanizer writing skill",
+      "effect": "biz-humanizer",
+      "source": "humanizer",
+      "category": "Components",
+      "style": "",
+      "effort": "Low",
+      "summary": "Compare an example before and after removing generic product copy.",
+      "use": "Editing product copy, reports and other prose",
+      "watch": "Fixed illustrative example based on the project guidance; this preview does not edit your text or run the skill.",
+      "order": 106,
+      "kind": "Original study",
+      "official": "https://github.com/blader/humanizer",
+      "url": "index.html?study=humanizer",
+      "cue": "Compare the original copy with the rewrite and look for specific details replacing generic claims.",
+      "lab": "business-preview.html?demo=humanizer"
+    },
+    {
+      "id": "colour-themes",
+      "title": "Dark colour themes",
+      "effect": "colour-themes",
+      "source": "atlas-colours",
+      "category": "Color",
+      "style": "",
+      "effort": "Low",
+      "summary": "Explore five dark palettes, swap coordinated accents and save or export your combinations.",
+      "use": "Choosing semantic colours for a dark interface",
+      "watch": "Graphite reproduces the supplied reference. Other palettes are original; primary and error retain separate roles.",
+      "order": 107,
+      "kind": "Original study",
+      "official": "https://tng4480.github.io/design-demo/colour-themes.html",
+      "url": "index.html?study=colour-themes",
+      "cue": "Switch dark palettes, change the accent set and inspect the export.",
+      "lab": "colour-themes.html"
+    },
+    {
       "id": "su-expand",
       "title": "Expanding strips",
       "source": "skiper-ui",
@@ -3626,7 +4315,7 @@
       "official": "https://skiper-ui.com/v1/skiper52",
       "effect": "su-expand",
       "category": "Components",
-      "order": 101,
+      "order": 108,
       "previewImage": "assets/previews/su-expand.jpg",
       "url": "index.html?study=su-expand",
       "cue": "Move between strips to expand one artwork while its neighbours contract.",
@@ -3645,7 +4334,7 @@
       "official": "https://skiper-ui.com/v1/skiper41",
       "effect": "su-blur",
       "category": "Components",
-      "order": 102,
+      "order": 109,
       "previewImage": "assets/previews/su-blur.jpg",
       "url": "index.html?study=su-blur",
       "cue": "Scroll inside the artwork. Compare the sharp centre with the softened edges.",
@@ -3664,7 +4353,7 @@
       "official": "https://skiper-ui.com/v1/skiper106",
       "effect": "su-caret",
       "category": "Components",
-      "order": 103,
+      "order": 110,
       "previewImage": "assets/previews/su-caret.jpg",
       "url": "index.html?study=su-caret",
       "cue": "Type into the field and move through the text with the arrow keys to test the caret.",
@@ -3683,7 +4372,7 @@
       "official": "https://amicro.dev/cards",
       "effect": "am-spread",
       "category": "Components",
-      "order": 104,
+      "order": 111,
       "previewImage": "assets/previews/am-spread.jpg",
       "url": "index.html?study=am-spread",
       "cue": "Move over the stack and watch the individual cards fan out and settle.",
@@ -3702,7 +4391,7 @@
       "watch": "Original GSAP study, not an Amicro or Skiper component. Replay, scrub or click the scene to move the reveal origin. Reduced motion changes scenes instantly.",
       "official": "https://gsap.com/docs/v3/GSAP/Timeline/",
       "effect": "tx-clip",
-      "order": 105,
+      "order": 112,
       "previewImage": "assets/previews/tx-clip.jpg",
       "url": "index.html?study=tx-clip",
       "cue": "Select a point in the scene to start the circular reveal from that position.",
@@ -3721,7 +4410,7 @@
       "watch": "Original GSAP portal composition with a masked SVG foreground and layered scale. Replay or scrub the progress slider. Reduced motion changes scenes instantly.",
       "official": "https://gsap.com/docs/v3/GSAP/Timeline/",
       "effect": "tx-zoom",
-      "order": 106,
+      "order": 113,
       "previewImage": "assets/previews/tx-zoom.jpg",
       "url": "index.html?study=tx-zoom",
       "cue": "Replay the zoom and follow the opening as it fills the frame.",
@@ -3740,7 +4429,7 @@
       "official": "https://skiper-ui.com/v1/skiper99",
       "style": "",
       "effect": "su-icons",
-      "order": 107,
+      "order": 114,
       "previewImage": "assets/previews/su-icons.jpg",
       "url": "index.html?study=su-icons",
       "cue": "Activate the arrow, menu and volume controls to compare their state changes.",
@@ -3759,7 +4448,7 @@
       "official": "https://skiper-ui.com/v1/skiper9",
       "style": "",
       "effect": "su-preloader",
-      "order": 108,
+      "order": 115,
       "previewImage": "assets/previews/su-preloader.jpg",
       "url": "index.html?study=su-preloader",
       "cue": "Restart the study and watch the staggered panels lift off the artwork.",
@@ -3778,7 +4467,7 @@
       "official": "https://skiper-ui.com/v1/skiper19",
       "style": "",
       "effect": "su-follow",
-      "order": 109,
+      "order": 116,
       "previewImage": "assets/previews/su-follow.jpg",
       "url": "index.html?study=su-follow",
       "cue": "Scroll inside the scene to draw the route, then reverse to retrace it.",
@@ -3797,11 +4486,231 @@
       "official": "https://skiper-ui.com/v1/skiper31",
       "style": "kinetic",
       "effect": "su-text-scroll",
-      "order": 110,
+      "order": 117,
       "previewImage": "assets/previews/su-text-scroll.jpg",
       "url": "index.html?study=su-text-scroll",
       "cue": "Scroll through the letters and watch their rotations converge on a shared baseline.",
       "lab": "interactions.html?demo=su-text-scroll"
+    },
+    {
+      "id": "liquid-glass",
+      "title": "Liquid glass lens",
+      "source": "liquid-glass-svg",
+      "category": "Styles",
+      "style": "liquid-glass",
+      "effort": "Medium",
+      "kind": "Original study",
+      "summary": "A draggable glass toolbar bends the stripes and type behind it.",
+      "use": "One floating control over imagery",
+      "watch": "Refraction renders in Chromium; other browsers get frosted glass.",
+      "official": "https://github.com/nikdelvin/liquid-glass",
+      "effect": "st-liquid-glass",
+      "order": 118,
+      "file": "studies/liquid-glass.html",
+      "previewImage": "assets/previews/liquid-glass.png",
+      "url": "index.html?study=liquid-glass",
+      "cue": "Drag the toolbar across the lettering. Watch the stripes bend along its rim.",
+      "lab": "studies/liquid-glass.html"
+    },
+    {
+      "id": "dither",
+      "title": "Ordered dither",
+      "source": "paper-shaders",
+      "category": "Styles",
+      "style": "dithering",
+      "effort": "Medium",
+      "kind": "Original study",
+      "summary": "A lit sphere drawn in two inks with a Bayer matrix.",
+      "use": "Developer and AI brand heroes",
+      "watch": "Canvas 2D at low resolution; Paper Shaders has a production Dithering shader.",
+      "official": "https://shaders.paper.design/dithering",
+      "effect": "st-dither",
+      "order": 119,
+      "file": "studies/dither.html",
+      "previewImage": "assets/previews/dither.png",
+      "url": "index.html?study=dither",
+      "cue": "Compare the two inks in the highlight and the deep shadow on the sphere.",
+      "lab": "studies/dither.html"
+    },
+    {
+      "id": "m3-expressive",
+      "title": "Expressive controls",
+      "source": "m3e",
+      "category": "Components",
+      "style": "expressive",
+      "effort": "Low",
+      "kind": "Original study",
+      "summary": "Buttons and segments that change shape as you press and pick.",
+      "use": "Consumer apps with energy",
+      "watch": "Not for dense enterprise UI.",
+      "official": "https://matraic.github.io/m3e",
+      "effect": "st-m3-expressive",
+      "order": 120,
+      "file": "studies/m3-expressive.html",
+      "previewImage": "assets/previews/m3-expressive.png",
+      "url": "index.html?study=m3-expressive",
+      "cue": "Press the buttons and switch segments to see the corners change shape.",
+      "lab": "studies/m3-expressive.html"
+    },
+    {
+      "id": "variable-type",
+      "title": "Variable-weight headline",
+      "source": "fancy-components",
+      "category": "Motion",
+      "style": "kinetic",
+      "effort": "Low",
+      "kind": "Original study",
+      "summary": "Letters thicken as the pointer comes near.",
+      "use": "One hero word on portfolios and launches",
+      "watch": "One short word; needs a variable font with a wght axis.",
+      "official": "https://fancycomponents.dev",
+      "effect": "st-variable-type",
+      "order": 121,
+      "file": "studies/variable-type.html",
+      "previewImage": "assets/previews/variable-type.png",
+      "url": "index.html?study=variable-type",
+      "cue": "Sweep across the headline and watch the nearest letters gain weight.",
+      "lab": "studies/variable-type.html"
+    },
+    {
+      "id": "grain-gradient",
+      "title": "Grain gradient",
+      "source": "fffuel",
+      "category": "Color",
+      "style": "mesh",
+      "effort": "Low",
+      "kind": "Original study",
+      "summary": "Soft mesh colour with film grain, exported as SVG.",
+      "use": "Backgrounds, covers, slides, social cards",
+      "watch": "Grain prevents banding; keep text on a solid layer.",
+      "official": "https://fffuel.co",
+      "effect": "st-grain-gradient",
+      "order": 122,
+      "file": "studies/grain-gradient.html",
+      "previewImage": "assets/previews/grain-gradient.png",
+      "url": "index.html?study=grain-gradient",
+      "cue": "Compare smooth and grainy areas, then inspect the exported SVG.",
+      "lab": "studies/grain-gradient.html"
+    },
+    {
+      "id": "contrast-scale",
+      "title": "Contrast-first colour scale",
+      "source": "adobe-leonardo",
+      "category": "Color",
+      "style": "",
+      "effort": "Low",
+      "kind": "Original study",
+      "summary": "Ten steps solved to exact contrast targets from one hue.",
+      "use": "Accessible design tokens for any medium",
+      "watch": "WCAG 2 ratios; copy the generated CSS variables.",
+      "official": "https://leonardocolor.io",
+      "effect": "st-contrast-scale",
+      "order": 123,
+      "file": "studies/contrast-scale.html",
+      "previewImage": "assets/previews/contrast-scale.png",
+      "url": "index.html?study=contrast-scale",
+      "cue": "Change the hue and compare the contrast targets across all ten steps.",
+      "lab": "studies/contrast-scale.html"
+    },
+    {
+      "id": "swiss-poster",
+      "title": "Swiss event poster",
+      "source": "google-fonts-business",
+      "category": "Graphics",
+      "style": "typographic-poster",
+      "effort": "Low",
+      "kind": "Original study",
+      "summary": "An A-ratio poster on a 6×8 grid with three compositions.",
+      "use": "Posters, covers, announcement images",
+      "watch": "Toggle the grid to see how everything snaps.",
+      "official": "https://fonts.google.com/specimen/Inter+Tight",
+      "effect": "st-swiss-poster",
+      "order": 124,
+      "file": "studies/swiss-poster.html",
+      "previewImage": "assets/previews/swiss-poster.png",
+      "url": "index.html?study=swiss-poster",
+      "cue": "Cycle through the three layouts and trace the alignment against the grid.",
+      "lab": "studies/swiss-poster.html"
+    },
+    {
+      "id": "riso-poster",
+      "title": "Two-ink riso poster",
+      "source": "riso-inks",
+      "category": "Graphics",
+      "style": "risograph",
+      "effort": "Low",
+      "kind": "Original study",
+      "summary": "Fluorescent inks overlap, drift and pick up paper grain.",
+      "use": "Zines, gig posters, indie brands",
+      "watch": "Hex inks are screen approximations.",
+      "official": "https://www.stencil.wiki/colors",
+      "effect": "st-riso-poster",
+      "order": 125,
+      "file": "studies/riso-poster.html",
+      "previewImage": "assets/previews/riso-poster.png",
+      "url": "index.html?study=riso-poster",
+      "cue": "Inspect the overlapping inks and the edges where the two print layers drift apart.",
+      "lab": "studies/riso-poster.html"
+    },
+    {
+      "id": "flow-field",
+      "title": "Flow field artwork",
+      "source": "flow-fields-essay",
+      "category": "Graphics",
+      "style": "generative",
+      "effort": "Medium",
+      "kind": "Original study",
+      "summary": "Seeded curves follow a noise field in a limited palette.",
+      "use": "Covers, packaging, hero imagery",
+      "watch": "Store the seed to reproduce a piece.",
+      "official": "https://tylerxhobbs.com/words/flow-fields",
+      "effect": "st-flow-field",
+      "order": 126,
+      "file": "studies/flow-field.html",
+      "previewImage": "assets/previews/flow-field.png",
+      "url": "index.html?study=flow-field",
+      "cue": "Change the seed and follow how the curves gather and separate.",
+      "lab": "studies/flow-field.html"
+    },
+    {
+      "id": "truchet-pattern",
+      "title": "Truchet pattern",
+      "source": "fffuel",
+      "category": "Graphics",
+      "style": "generative",
+      "effort": "Low",
+      "kind": "Original study",
+      "summary": "Rotated tiles join into continuous woven paths.",
+      "use": "Packaging, textures, backgrounds",
+      "watch": "Stroke about a sixth of the tile size.",
+      "official": "https://fffuel.co",
+      "effect": "st-truchet-pattern",
+      "order": 127,
+      "file": "studies/truchet-pattern.html",
+      "previewImage": "assets/previews/truchet-pattern.png",
+      "url": "index.html?study=truchet-pattern",
+      "cue": "Trace a path through adjacent tiles as their rotations change.",
+      "lab": "studies/truchet-pattern.html"
+    },
+    {
+      "id": "annotated-chart",
+      "title": "Annotated line chart",
+      "source": "observable-plot",
+      "category": "Graphics",
+      "style": "data-graphics",
+      "effort": "Medium",
+      "kind": "Original study",
+      "summary": "The title states the finding; one line is highlighted and labelled.",
+      "use": "Reports, articles, slides",
+      "watch": "Illustrative data; direct labels instead of a legend.",
+      "official": "https://observablehq.com/plot",
+      "effect": "st-annotated-chart",
+      "order": 128,
+      "file": "studies/annotated-chart.html",
+      "previewImage": "assets/previews/annotated-chart.png",
+      "url": "index.html?study=annotated-chart",
+      "cue": "Match the claim in the title to the highlighted line and its direct label.",
+      "lab": "studies/annotated-chart.html"
     }
   ],
   "inspirations": [
