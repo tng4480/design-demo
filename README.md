@@ -2,7 +2,7 @@
 
 **Hosting: GitHub Pages. No ChatGPT Sites or Cloudflare configuration.**
 
-A searchable visual palette of **105 studies, 56 sources, and all 20 requested styles**. Includes a four-part scrolling lab and a real two-page Barba transition.
+A searchable visual palette of **111 studies, 57 sources, and all 20 requested styles**. Includes a four-part scrolling lab and a real two-page Barba transition.
 
 ## Run locally
 
@@ -12,6 +12,12 @@ npm start
 ```
 
 Open http://127.0.0.1:4173. `dist/` is a complete static frontend; the pinned animation libraries are already vendored. Google Fonts are optional and have system-font fallbacks. No API keys, database, backend or AI calls are required.
+
+## Agent access
+
+Link to `agents.html` for the static directory or `catalog.json` for structured data. Resolve each study’s `url` and optional full-page `lab` relative to that catalog. The `cue` describes what to try. Study links such as `index.html?study=holo-card` work under a Pages project path. Left and right arrows move through the filtered results when focus is outside a demo.
+
+Edit the viewing instructions and lab mapping in `scripts/study-guide.mjs`. Run `node scripts/guide-build.mjs` after changes. The main catalog generator also runs this step. Run `npm run check` before publishing.
 
 ## Explore
 

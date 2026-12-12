@@ -22,7 +22,6 @@ assert.equal(catalog.demos.filter(d=>d.effect.startsWith('dp-')).length,4);
 assert.equal(catalog.demos.filter(d=>d.effect.startsWith('sk-')).length,3);
 const localFrames=JSON.parse(await readFile('componentry/images.json','utf8'));for(const file of Object.values(localFrames))assert((await stat('dist/'+file)).size>0,`Missing scroll artwork: ${file}`);
 const rbPage=await readFile('dist/react-bits.html','utf8');assert(rbPage.includes('react-bits-app/app-'));
-console.log(`Validated ${catalog.demos.length} studies, ${catalog.sources.length} sources, all 20 styles, script syntax, local assets, and library notices.`);
 
 assert.equal(catalog.demos.filter(d=>d.kind==='Runs Skiper UI').length,6);
 assert.equal(catalog.demos.filter(d=>d.kind==='Runs Amicro').length,1);
@@ -41,3 +40,22 @@ for(const file of ['MOTION_PRIMITIVES_LICENSE.txt','TEXT_STUDIES_NOTICES.txt'])a
 for(const id of ['im-reveal','im-fade','im-push'])assert(catalog.demos.some(d=>d.id===id));
 for(const file of ['image-preview.html','image-studies.js','image-studies.css','IMAGE_STUDIES_NOTICES.txt','assets/react-bits/landscape.svg'])assert((await stat('dist/'+file)).size>0);
 assert.equal(spawnSync(process.execPath,['--check','dist/image-studies.js']).status,0);
+
+const {enrich}=await import('./study-guide.mjs');
+const guide=await readFile('dist/agents.html','utf8');
+assert.equal(guide.match(/<article id=/g)?.length,catalog.demos.length);
+for(const demo of catalog.demos){
+ const expected=enrich(demo);
+ assert.equal(demo.url,expected.url,demo.id);
+ assert.equal(demo.cue,expected.cue,demo.id);
+ assert.equal(demo.lab,expected.lab,demo.id);
+ assert(guide.includes(`href="${demo.url}"`)&&guide.includes(`id="${demo.id}"`),demo.id);
+ if(demo.lab){
+  const lab=new URL(demo.lab,'https://example.org/design-demo/');
+  assert(lab.pathname.startsWith('/design-demo/'));
+  const page=await readFile('dist/'+lab.pathname.slice('/design-demo/'.length),'utf8');
+  if(lab.hash)assert(page.includes(`id="${lab.hash.slice(1)}"`),demo.id);
+ }
+}
+for(const file of ['studio.css','embedded.css'])assert((await stat('dist/'+file)).size);
+console.log(`Validated ${catalog.demos.length} studies, ${catalog.sources.length} sources, all 20 styles, agent guide, study links, script syntax, local assets, and library notices.`);

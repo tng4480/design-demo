@@ -139,3 +139,4 @@ Object.assign(overrides,{'vhs-title':'https://reactbits.dev/backgrounds/crt-warp
 for(const d of demos)if(overrides[d.id])d.official=overrides[d.id];
 await writeFile('dist/catalog.json',JSON.stringify({checkedAt:'2026-10-14',sources,styles,demos,inspirations:scroll.inspirations,method:'Primary official websites and GitHub repository pages. Original live studies are labelled separately from library-driven demos. Effort/fit are editorial judgments. Source pricing, license and availability are snapshots; unresolved domains are retained. Not every linked website animation has been visually tested.'},null,2));
 console.log(`${sources.length} sources / ${demos.length} studies / ${styles.length} styles`);
+await import('./guide-build.mjs');

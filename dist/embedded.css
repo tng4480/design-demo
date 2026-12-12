@@ -1,0 +1,50 @@
+/* Applied inside the local preview frames only. Full labs retain their own toolbars. */
+:focus-visible{outline:3px solid #6487f1;outline-offset:3px}
+.stage.embedded:has(.icon-samples){background:radial-gradient(ellipse at top,#fafcff,#cbd9f6)}
+.icon-samples{gap:19px;color:#19274c}
+.icon-action{width:99px;height:99px;border-radius:28px;box-shadow:0 16px 24px -10px #25386240,inset 0 2px white}
+.icon-action:active{box-shadow:inset 0 2px 8px #15234b33}
+.stage.embedded:has(.fan-toggle){background:radial-gradient(ellipse at 50% 45%,#fff5ed,#ebd5c7)}
+.fan-toggle{scale:1.18}
+.fan-toggle>span,.blur-demo>.control,.scroll-buttons .control,.scroll-buttons span{font-size:13px}
+.caret-demo{max-width:470px;gap:28px}
+.caret-demo label{font-size:14px;color:#244138;font-weight:600}
+.caret-demo label>div{box-shadow:0 6px 16px #23332a10;border-radius:15px}
+.caret-demo input{font-weight:400}
+.stage.embedded .expand-strips{width:96%!important}
+.expand-strips>div>div>button{box-shadow:0 12px 24px -9px #14263955}
+.blur-row img{height:138px;border-radius:10px}
+.preloader-demo{height:332px;width:92%;box-shadow:0 10px 26px #0d201834}
+.preloader-curtain i{background:linear-gradient(180deg,#142b21,#45634d)}
+.scroll-surface:has(.scroll-type){background:#202633;color:#f9f6e8}
+.scroll-type span{color:#d8eea9}
+.scroll-surface:has(.follow-art){background:radial-gradient(#869a782e 1px,transparent 1px) 0 0/15px 15px,#e6eddb}
+.follow-line path{stroke:#2b694d;filter:drop-shadow(0 6px 5px #28574022)}
+.embedded .edition,.embedded .baseline,.embedded .label,.embedded nav{font-size:12px;letter-spacing:.06em}
+.embedded .headline{letter-spacing:-.065em;text-wrap:balance}
+.embedded.lines .headline{letter-spacing:-.048em;font-style:italic}
+.embedded.letters .headline{font-weight:800}
+.embedded .frame{border-radius:13px;box-shadow:0 8px 24px -12px #13264d70}
+.embedded .hero-copy>small,.embedded .orb-copy>small,.embedded .type-composition>small,.embedded .glass-composition>small{display:none}
+.embedded .hero-copy h1{font-size:42px;letter-spacing:-.06em;line-height:1.01}
+.embedded .hero-copy p,.embedded .orb-copy p,.embedded .type-composition p:not(.blur-headline),.embedded .glass-composition p{font-size:12px;line-height:1.4;color:#e1e2ee}
+.embedded .type-composition h1,.embedded .blur-headline{font-size:38px;letter-spacing:-.05em}
+.embedded .art-caption b,.embedded .pixel-face b{font-size:26px;line-height:1.04;letter-spacing:-.045em}
+.embedded .pixel-face b{color:#fff;text-shadow:0 1px 8px #150f28b0}
+.embedded .card-composition>small,.embedded .pixel-composition>small{font-size:10px;letter-spacing:.06em}
+.workspace-toolbar{background:#e8eee3;color:#344933;font-size:13px}
+.workspace-preview{background:linear-gradient(#fff,#f5f5ee)}
+.workspace-preview img{box-shadow:0 12px 22px -10px #1a242d55}
+.setting-panel{background:white;box-shadow:0 12px 29px -10px #23342422;border-radius:14px}
+.setting-panel p,.workspace-preview p,.tabs-demo>small,.comparison-title small{color:#515b4b}
+.comparison-art{border-radius:14px;box-shadow:0 14px 24px -10px #141d3d45}
+.theme-product{box-shadow:0 13px 28px -10px #1a242522}
+.hover-card,.circuit-fit{filter:drop-shadow(0 10px 15px #111c2822)}
+.hover-options label,.circuit-options button{font-size:12px}
+.embedded .masthead h1,.embedded .lead h2{letter-spacing:-.055em}
+.embedded .print-aside h3{line-height:1.04}
+.embedded .swiss-hero h1{letter-spacing:-.068em;line-height:.92}
+.embedded .botanical-copy h1{font-size:74px;line-height:1.01}
+.embedded .max-copy h1{letter-spacing:-.055em;line-height:.93}
+.embedded .comparison iframe{height:450px;border-radius:9px}
+.embedded .lab-toolbar label,.embedded .comparison h2{font-size:12px}

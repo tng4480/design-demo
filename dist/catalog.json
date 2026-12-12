@@ -1854,7 +1854,9 @@
       "watch": "Original procedural shader; not the Paper Liquid Metal component.",
       "order": 0,
       "kind": "Runs Three.js",
-      "official": "https://shaders.paper.design/neuro-noise"
+      "official": "https://shaders.paper.design/liquid-metal",
+      "url": "index.html?study=liquid-metal",
+      "cue": "Sweep across the silver ridges. Watch the highlights curve around the pointer."
     },
     {
       "id": "particle-type",
@@ -1869,7 +1871,9 @@
       "watch": "Canvas text is decorative; retain readable DOM text.",
       "order": 1,
       "kind": "Original study",
-      "official": "https://componentry.dev/docs/components/cursor-driven-particle-typography"
+      "official": "https://componentry.dev/docs/components/cursor-driven-particle-typography",
+      "url": "index.html?study=particle-type",
+      "cue": "Pass through the letters and move away. Each dot springs back into place."
     },
     {
       "id": "holo-card",
@@ -1884,7 +1888,9 @@
       "watch": "Original CSS iridescence, not the upstream Holo Card code.",
       "order": 2,
       "kind": "Original study",
-      "official": "https://reactbits.dev/components/holo-card"
+      "official": "https://reactbits.dev/components/holo-card",
+      "url": "index.html?study=holo-card",
+      "cue": "Trace the corners of the pass. Look for the foil reflection moving against the tilt."
     },
     {
       "id": "glass-player",
@@ -1899,7 +1905,9 @@
       "watch": "CSS backdrop glass; Kokonut uses richer SVG refraction.",
       "order": 3,
       "kind": "Original study",
-      "official": "https://kokonutui.com/docs/cards/liquid-glass-card"
+      "official": "https://kokonutui.com/docs/cards/liquid-glass-card",
+      "url": "index.html?study=glass-player",
+      "cue": "Change track, then press play. Watch the progress bar against the frosted panel."
     },
     {
       "id": "motion-spring",
@@ -1914,7 +1922,9 @@
       "watch": "Runs the pinned Motion JavaScript library.",
       "order": 4,
       "kind": "Runs Motion",
-      "official": "https://motion.dev/examples/react-layout-animation"
+      "official": "https://motion.dev/examples/react-layout-animation",
+      "url": "index.html?study=motion-spring",
+      "cue": "Switch from Create to Collect and back. Watch the indicator settle under the label."
     },
     {
       "id": "live-chart",
@@ -1929,7 +1939,9 @@
       "watch": "Original canvas study, not Bklit/Visx source. Data is synthetic.",
       "order": 5,
       "kind": "Original study",
-      "official": "https://bklit.com/docs/components/live-line-chart"
+      "official": "https://bklit.com/docs/components/live-line-chart",
+      "url": "index.html?study=live-chart",
+      "cue": "Pause the stream and move along the line to inspect individual values."
     },
     {
       "id": "mesh-surface",
@@ -1944,7 +1956,9 @@
       "watch": "CSS study; does not run the Shadergradient renderer.",
       "order": 6,
       "kind": "Original study",
-      "official": "https://shadergradient.co/"
+      "official": "https://shadergradient.co/",
+      "url": "index.html?study=mesh-surface",
+      "cue": "Follow the colour boundaries behind the lettering as the fields overlap."
     },
     {
       "id": "vanta-topology",
@@ -1959,7 +1973,9 @@
       "watch": "Runs actual Vanta TOPOLOGY with p5.js 1.1.9. Change the accent or generate a fresh pattern. This effect is autonomous, not pointer-reactive.",
       "order": 7,
       "kind": "Runs Vanta",
-      "official": "https://www.vantajs.com/?effect=topology"
+      "official": "https://www.vantajs.com/?effect=topology",
+      "url": "index.html?study=vanta-topology",
+      "cue": "Let the contours build, then choose New pattern to see the first strokes."
     },
     {
       "id": "vanta-net",
@@ -1974,7 +1990,9 @@
       "watch": "Runs Vanta 0.5.24 with Three.js r134. At most two instances run concurrently.",
       "order": 8,
       "kind": "Runs Vanta",
-      "official": "https://www.vantajs.com/"
+      "official": "https://www.vantajs.com/",
+      "url": "index.html?study=vanta-net",
+      "cue": "Move across the network and watch the depth between connected points."
     },
     {
       "id": "vanta-fog",
@@ -1989,7 +2007,9 @@
       "watch": "Runs the actual Vanta FOG effect. Provide a static fallback on unsupported devices.",
       "order": 9,
       "kind": "Runs Vanta",
-      "official": "https://www.vantajs.com/"
+      "official": "https://www.vantajs.com/",
+      "url": "index.html?study=vanta-fog",
+      "cue": "Follow the boundary between the light and dark clouds as it dissolves."
     },
     {
       "id": "vanta-waves",
@@ -2004,7 +2024,9 @@
       "watch": "Runs actual Vanta WAVES, not the local liquid shader. Compatible Three.js is pinned separately.",
       "order": 10,
       "kind": "Runs Vanta",
-      "official": "https://www.vantajs.com/"
+      "official": "https://www.vantajs.com/",
+      "url": "index.html?study=vanta-waves",
+      "cue": "Move diagonally across the waves. Watch light move from facet to facet."
     },
     {
       "id": "vanta-globe",
@@ -2019,7 +2041,9 @@
       "watch": "Runs actual Vanta GLOBE. WebGL cost is substantial; prefer one background in your product.",
       "order": 11,
       "kind": "Runs Vanta",
-      "official": "https://www.vantajs.com/"
+      "official": "https://www.vantajs.com/",
+      "url": "index.html?study=vanta-globe",
+      "cue": "Follow a single connection around the sphere to see how depth is drawn."
     },
     {
       "id": "wire-orbit",
@@ -2034,7 +2058,9 @@
       "watch": "Runs Three.js; not Drei. WebGL fallback included.",
       "order": 12,
       "kind": "Runs Three.js",
-      "official": "https://drei.docs.pmnd.rs/shaders/mesh-transmission-material"
+      "official": "https://drei.docs.pmnd.rs/",
+      "url": "index.html?study=wire-orbit",
+      "cue": "Move across the knot and compare the front and back edges as it turns."
     },
     {
       "id": "split-display",
@@ -2049,7 +2075,9 @@
       "watch": "Original DOM flip study; official Componentry example linked.",
       "order": 13,
       "kind": "Original study",
-      "official": "https://componentry.dev/docs/components/split-flap-display"
+      "official": "https://componentry.dev/docs/components/split-flap-display",
+      "url": "index.html?study=split-display",
+      "cue": "Flip the word. Watch the five cells change in sequence at the centre seam."
     },
     {
       "id": "neon-button",
@@ -2064,7 +2092,9 @@
       "watch": "Glow is decorative; the button remains semantic.",
       "order": 14,
       "kind": "Original study",
-      "official": "https://uiverse.io/"
+      "official": "https://uiverse.io/",
+      "url": "index.html?study=neon-button",
+      "cue": "Press the button and compare the illuminated edge with the softer outer glow."
     },
     {
       "id": "bauhaus-poster",
@@ -2079,7 +2109,9 @@
       "watch": "Original CSS composition, not a css-doodle export.",
       "order": 15,
       "kind": "Original study",
-      "official": "https://css-doodle.com/"
+      "official": "https://css-doodle.com/",
+      "url": "index.html?study=bauhaus-poster",
+      "cue": "Trace the repeated quarter circles across the grid and the spaces between them."
     },
     {
       "id": "onboarding",
@@ -2094,7 +2126,9 @@
       "watch": "Original implementation; official checklist linked.",
       "order": 16,
       "kind": "Original study",
-      "official": "https://ui.watermelon.sh/animated-components/onboarding-checklist"
+      "official": "https://ui.watermelon.sh/animated-components/onboarding-checklist",
+      "url": "index.html?study=onboarding",
+      "cue": "Complete the remaining tasks, then clear one. Watch both the heading and progress change."
     },
     {
       "id": "liquid-morph",
@@ -2109,7 +2143,9 @@
       "watch": "SVG/CSS shape study; not a liquid simulation or Anime.js integration.",
       "order": 17,
       "kind": "Original study",
-      "official": "https://animejs.com/documentation/"
+      "official": "https://animejs.com/documentation/",
+      "url": "index.html?study=liquid-morph",
+      "cue": "Follow the silhouette through a full loop. Notice how the highlights track its shape."
     },
     {
       "id": "clay-toggle",
@@ -2124,7 +2160,9 @@
       "watch": "CSS relief; no 3D assets or physical scene.",
       "order": 18,
       "kind": "Original study",
-      "official": "https://uiverse.io/"
+      "official": "https://uiverse.io/",
+      "url": "index.html?study=clay-toggle",
+      "cue": "Press each control and watch its raised edge flatten into the surface."
     },
     {
       "id": "ascii-orbit",
@@ -2139,7 +2177,9 @@
       "watch": "Original CPU character projection, not React Bits ASCII Text.",
       "order": 19,
       "kind": "Original study",
-      "official": "https://reactbits.dev/text-animations/ascii-text"
+      "official": "https://reactbits.dev/text-animations/ascii-text",
+      "url": "index.html?study=ascii-orbit",
+      "cue": "Look through the opening in the rotating ring. Character density creates the shading."
     },
     {
       "id": "kinetic-headline",
@@ -2154,7 +2194,9 @@
       "watch": "Runs Motion on semantic text; pause and replay available.",
       "order": 20,
       "kind": "Runs Motion",
-      "official": "https://motion.dev/examples/react-layout-animation"
+      "official": "https://motion.dev",
+      "url": "index.html?study=kinetic-headline",
+      "cue": "Replay the entrance. Compare when the first and last letters settle on the baseline."
     },
     {
       "id": "iso-layers",
@@ -2169,7 +2211,9 @@
       "watch": "CSS perspective study; not a Three.js scene.",
       "order": 21,
       "kind": "Original study",
-      "official": "https://drei.docs.pmnd.rs/shaders/mesh-transmission-material"
+      "official": "https://drei.docs.pmnd.rs/",
+      "url": "index.html?study=iso-layers",
+      "cue": "Follow the aligned corners through the three floating planes."
     },
     {
       "id": "comic-badge",
@@ -2184,7 +2228,9 @@
       "watch": "Original lettering study. Keep primary content calm.",
       "order": 22,
       "kind": "Original study",
-      "official": "https://magicui.design/docs/components/comic-text"
+      "official": "https://magicui.design/docs/components/comic-text",
+      "url": "index.html?study=comic-badge",
+      "cue": "Look at the lettering, offset ink shadow and burst as three separate layers."
     },
     {
       "id": "vhs-title",
@@ -2199,7 +2245,9 @@
       "watch": "Static offsets and mild motion, no rapid flashing.",
       "order": 23,
       "kind": "Original study",
-      "official": "https://reactbits.dev/backgrounds/crt-warp"
+      "official": "https://reactbits.dev/backgrounds/crt-warp",
+      "url": "index.html?study=vhs-title",
+      "cue": "Inspect the red and blue edges of the type through the horizontal scanlines."
     },
     {
       "id": "halftone-poster",
@@ -2214,7 +2262,9 @@
       "watch": "CSS halftone study; official Paper shader linked.",
       "order": 24,
       "kind": "Original study",
-      "official": "https://shaders.paper.design/halftone-dots"
+      "official": "https://shaders.paper.design/halftone-dots",
+      "url": "index.html?study=halftone-poster",
+      "cue": "Drag Dot scale between extremes to compare coarse and fine print screens."
     },
     {
       "id": "pixel-console",
@@ -2229,7 +2279,9 @@
       "watch": "Original pixel grid/CSS; official NES.css is linked.",
       "order": 25,
       "kind": "Original study",
-      "official": "https://nostalgic-css.github.io/NES.css/"
+      "official": "https://nostalgic-css.github.io/NES.css/",
+      "url": "index.html?study=pixel-console",
+      "cue": "Use the arrow controls to move the sprite. Watch the square pixel edges."
     },
     {
       "id": "blueprint-system",
@@ -2244,7 +2296,9 @@
       "watch": "Original SVG diagram; not Rough.js integration.",
       "order": 26,
       "kind": "Original study",
-      "official": "https://roughjs.com/"
+      "official": "https://roughjs.com/",
+      "url": "index.html?study=blueprint-system",
+      "cue": "Follow each connection from the outer modules into the central square."
     },
     {
       "id": "deco-ticket",
@@ -2259,7 +2313,9 @@
       "watch": "Original CSS/SVG composition; Framer marketplace is an asset source.",
       "order": 27,
       "kind": "Original study",
-      "official": "https://www.framer.com/marketplace/components/liquid-shader/"
+      "official": "https://www.framer.com/marketplace/components/",
+      "url": "index.html?study=deco-ticket",
+      "cue": "Compare the nested arch, fine border and centred lettering on the ticket."
     },
     {
       "id": "brutal-pricing",
@@ -2274,7 +2330,9 @@
       "watch": "Original CSS; related shadcn-style components linked.",
       "order": 28,
       "kind": "Original study",
-      "official": "https://www.neobrutalism.dev/docs"
+      "official": "https://www.neobrutalism.dev/docs",
+      "url": "index.html?study=brutal-pricing",
+      "cue": "Press the plan button. Compare its hard shadow with the larger card shadow."
     },
     {
       "id": "spotlight-card",
@@ -2289,7 +2347,9 @@
       "watch": "Original CSS spotlight, not Aceternity source.",
       "order": 29,
       "kind": "Original study",
-      "official": "https://ui.aceternity.com/components/card-spotlight"
+      "official": "https://ui.aceternity.com/components/card-spotlight",
+      "url": "index.html?study=spotlight-card",
+      "cue": "Sweep across the border and centre to see where the light falls."
     },
     {
       "id": "activity-rings",
@@ -2304,7 +2364,9 @@
       "watch": "Original SVG study; synthetic progress values.",
       "order": 30,
       "kind": "Original study",
-      "official": "https://kokonutui.com/docs/cards/apple-activity-card"
+      "official": "https://kokonutui.com/docs/cards/apple-activity-card",
+      "url": "index.html?study=activity-rings",
+      "cue": "Replay the arcs. Match each colour to its percentage as the rings fill."
     },
     {
       "id": "command-palette",
@@ -2319,7 +2381,9 @@
       "watch": "Original semantic command study, not shadcn primitives.",
       "order": 31,
       "kind": "Original study",
-      "official": "https://ui.shadcn.com/docs/components/command"
+      "official": "https://ui.shadcn.com/docs/components/command",
+      "url": "index.html?study=command-palette",
+      "cue": "Type “project”, use the arrow keys to focus a result and press Enter."
     },
     {
       "id": "contextual-ai",
@@ -2334,7 +2398,9 @@
       "watch": "Illustrative UI only; no prompt is sent to an AI service.",
       "order": 32,
       "kind": "Original study",
-      "official": "https://ui.watermelon.sh/animated-components/contextual-ai-bar"
+      "official": "https://ui.watermelon.sh/animated-components/contextual-ai-bar",
+      "url": "index.html?study=contextual-ai",
+      "cue": "Select the star to open the text field. Type a sample prompt and try the arrow."
     },
     {
       "id": "hold-action",
@@ -2349,7 +2415,9 @@
       "watch": "Demo only; keyboard Space/Enter supported.",
       "order": 33,
       "kind": "Original study",
-      "official": "https://kokonutui.com/docs/buttons/hold-button"
+      "official": "https://kokonutui.com/docs/buttons/hold-button",
+      "url": "index.html?study=hold-action",
+      "cue": "Release halfway to cancel, then hold until the fill reaches the far edge."
     },
     {
       "id": "magnetic-dock",
@@ -2364,7 +2432,9 @@
       "watch": "Original dock study. Touch uses normal-size targets.",
       "order": 34,
       "kind": "Original study",
-      "official": "https://componentry.dev/docs/components/hover-transition"
+      "official": "https://componentry.dev",
+      "url": "index.html?study=magnetic-dock",
+      "cue": "Move across the icons or Tab through them to compare magnification and focus."
     },
     {
       "id": "fluted-glass",
@@ -2379,7 +2449,9 @@
       "watch": "CSS illustration, not true refraction or Paper shader.",
       "order": 35,
       "kind": "Original study",
-      "official": "https://shaders.paper.design/fluted-glass"
+      "official": "https://shaders.paper.design/fluted-glass",
+      "url": "index.html?study=fluted-glass",
+      "cue": "Look along the vertical ridges where two colours meet behind the type."
     },
     {
       "id": "retro-grid",
@@ -2394,7 +2466,9 @@
       "watch": "Original CSS grid study.",
       "order": 36,
       "kind": "Original study",
-      "official": "https://magicui.design/docs/components/retro-grid"
+      "official": "https://magicui.design/docs/components/retro-grid",
+      "url": "index.html?study=retro-grid",
+      "cue": "Follow the perspective lines to the sun and compare their spacing at the horizon."
     },
     {
       "id": "pixel-loader",
@@ -2409,7 +2483,9 @@
       "watch": "Illustrative loading; never hides real content.",
       "order": 37,
       "kind": "Original study",
-      "official": "https://css-doodle.com/"
+      "official": "https://css-doodle.com/",
+      "url": "index.html?study=pixel-loader",
+      "cue": "Watch the delay pass from pixel to pixel through a complete loop."
     },
     {
       "id": "aurora",
@@ -2424,7 +2500,9 @@
       "watch": "Original CSS approximation. Blur-heavy on large surfaces.",
       "order": 38,
       "kind": "Original study",
-      "official": "https://componentry.dev/docs/components/hover-transition"
+      "official": "https://componentry.dev",
+      "url": "index.html?study=aurora",
+      "cue": "Track the overlapping ribbons behind the stationary headline."
     },
     {
       "id": "beam-network",
@@ -2439,7 +2517,9 @@
       "watch": "Original SVG path motion, not upstream Animated Beam.",
       "order": 39,
       "kind": "Original study",
-      "official": "https://magicui.design/docs/components/animated-beam"
+      "official": "https://magicui.design/docs/components/animated-beam",
+      "url": "index.html?study=beam-network",
+      "cue": "Follow a moving dash from an outer node through the central junction."
     },
     {
       "id": "glass-nav",
@@ -2454,7 +2534,9 @@
       "watch": "Original CSS glass; labelled demo sections.",
       "order": 40,
       "kind": "Original study",
-      "official": "https://kokonutui.com/docs/cards/apple-activity-card"
+      "official": "https://kokonutui.com/docs/navigation/morphic-navbar",
+      "url": "index.html?study=glass-nav",
+      "cue": "Select each destination. Check how the active pill separates from the translucent bar."
     },
     {
       "id": "mesh-palette",
@@ -2469,7 +2551,9 @@
       "watch": "Local curated presets, not Khroma personalized AI.",
       "order": 41,
       "kind": "Original study",
-      "official": "https://www.khroma.co/"
+      "official": "https://www.khroma.co/",
+      "url": "index.html?study=mesh-palette",
+      "cue": "Choose Next palette to recolour the full field. Select a swatch to copy its hex value."
     },
     {
       "id": "color-scale",
@@ -2484,7 +2568,9 @@
       "watch": "Local RGB interpolation, not perceptually uniform OKLCH.",
       "order": 42,
       "kind": "Original study",
-      "official": "https://colorkit.io/"
+      "official": "https://colorkit.io/",
+      "url": "index.html?study=color-scale",
+      "cue": "Change either endpoint and select one of the seven shades to copy it."
     },
     {
       "id": "palette-generator",
@@ -2499,7 +2585,9 @@
       "watch": "Local presets, not Coolors generation. Contrast ratio is calculated.",
       "order": 43,
       "kind": "Original study",
-      "official": "https://coolors.co/generate"
+      "official": "https://coolors.co/generate",
+      "url": "index.html?study=palette-generator",
+      "cue": "Cycle the palettes and compare text contrast, then copy a swatch."
     },
     {
       "id": "token-preview",
@@ -2514,7 +2602,9 @@
       "watch": "Color input updates live; contrast checks only text/background.",
       "order": 44,
       "kind": "Original study",
-      "official": "https://www.realtimecolors.com/"
+      "official": "https://www.realtimecolors.com/",
+      "url": "index.html?study=token-preview",
+      "cue": "Change Text, Background and Accent independently. Check the updated contrast ratio."
     },
     {
       "id": "wave-assets",
@@ -2529,7 +2619,9 @@
       "watch": "Original SVG assets; not Haikei exports.",
       "order": 45,
       "kind": "Original study",
-      "official": "https://haikei.app/"
+      "official": "https://haikei.app/",
+      "url": "index.html?study=wave-assets",
+      "cue": "Follow the overlapping curves across the frame and compare their silhouettes."
     },
     {
       "id": "gradient-tokens",
@@ -2544,7 +2636,9 @@
       "watch": "Original gradients; not Open Props token values.",
       "order": 46,
       "kind": "Original study",
-      "official": "https://open-props.style/"
+      "official": "https://open-props.style/",
+      "url": "index.html?study=gradient-tokens",
+      "cue": "Select a gradient to copy its CSS, including the angle and colour stops."
     },
     {
       "id": "framer-showcase",
@@ -2559,7 +2653,9 @@
       "watch": "Original slider; paid Framer assets are linked, not copied.",
       "order": 47,
       "kind": "Original study",
-      "official": "https://www.framer.com/marketplace/components/liquid-shader/"
+      "official": "https://www.framer.com/marketplace/components/",
+      "url": "index.html?study=framer-showcase",
+      "cue": "Select the dots beneath the artwork to compare the three compositions."
     },
     {
       "id": "manus-brief",
@@ -2574,7 +2670,9 @@
       "watch": "Illustration only; no Manus API integration or AI output.",
       "order": 48,
       "kind": "Original study",
-      "official": "https://awesome.manus.space/?category=web-app"
+      "official": "https://awesome.manus.space/?category=web-app",
+      "url": "index.html?study=manus-brief",
+      "cue": "Run the sample brief and inspect the fixed layout specification that appears."
     },
     {
       "id": "drawer",
@@ -2589,7 +2687,10 @@
       "watch": "Runs actual Vaul 1.1.2 with gesture-driven dismissal, an overlay and keyboard focus containment. Open the full-page example to test native-sized touch gestures. Upstream currently marks the project unmaintained.",
       "order": 49,
       "kind": "Runs Vaul",
-      "official": "https://vaul.emilkowal.ski/"
+      "official": "https://vaul.emilkowal.ski/",
+      "url": "index.html?study=drawer",
+      "cue": "Open the sheet, drag it down, then reopen and tap the backdrop.",
+      "lab": "drawer.html"
     },
     {
       "id": "retro-window",
@@ -2604,7 +2705,9 @@
       "watch": "Original CSS window; official 98.css examples linked.",
       "order": 50,
       "kind": "Original study",
-      "official": "https://jdan.github.io/98.css/"
+      "official": "https://jdan.github.io/98.css/",
+      "url": "index.html?study=retro-window",
+      "cue": "Switch between Ideas, Files and About. Use × to reset the window."
     },
     {
       "id": "sketch-card",
@@ -2619,7 +2722,9 @@
       "watch": "Original SVG sketch, not Rough.js output.",
       "order": 51,
       "kind": "Original study",
-      "official": "https://roughjs.com/"
+      "official": "https://roughjs.com/",
+      "url": "index.html?study=sketch-card",
+      "cue": "Inspect the doubled outline, paper tilt and loose lettering at the corners."
     },
     {
       "id": "theme-card",
@@ -2634,7 +2739,9 @@
       "watch": "Original CSS themes; no daisyUI dependency.",
       "order": 52,
       "kind": "Original study",
-      "official": "https://daisyui.com/components/"
+      "official": "https://daisyui.com/components/",
+      "url": "index.html?study=theme-card",
+      "cue": "Select the three colour dots. Compare the same heading and action in each theme."
     },
     {
       "id": "svelte-pattern",
@@ -2649,7 +2756,9 @@
       "watch": "Vanilla study; official Svelte implementation linked.",
       "order": 53,
       "kind": "Original study",
-      "official": "https://shadcn-svelte.com/docs"
+      "official": "https://shadcn-svelte.com/docs",
+      "url": "index.html?study=svelte-pattern",
+      "cue": "Filter by “Review”, then clear the field to restore all project rows."
     },
     {
       "id": "stars",
@@ -2664,7 +2773,9 @@
       "watch": "Original Canvas engine, not tsParticles.",
       "order": 54,
       "kind": "Original study",
-      "official": "https://particles.js.org/samples"
+      "official": "https://particles.js.org/samples",
+      "url": "index.html?study=stars",
+      "cue": "Move across the star field. Compare how far bright and faint points travel."
     },
     {
       "id": "holo-button",
@@ -2679,7 +2790,9 @@
       "watch": "CSS-only study; button click produces feedback.",
       "order": 55,
       "kind": "Original study",
-      "official": "https://uiverse.io/"
+      "official": "https://uiverse.io/",
+      "url": "index.html?study=holo-button",
+      "cue": "Follow the spectrum around the thin border and press the action."
     },
     {
       "id": "deco-mark",
@@ -2694,7 +2807,9 @@
       "watch": "Original vector ornament.",
       "order": 56,
       "kind": "Original study",
-      "official": "https://www.framer.com/marketplace/components/liquid-shader/"
+      "official": "https://www.framer.com/marketplace/components/",
+      "url": "index.html?study=deco-mark",
+      "cue": "Compare the stepped arches on each side of the central axis."
     },
     {
       "id": "bauhaus-layout",
@@ -2709,7 +2824,9 @@
       "watch": "Original static composition.",
       "order": 57,
       "kind": "Original study",
-      "official": "https://css-doodle.com/"
+      "official": "https://css-doodle.com/",
+      "url": "index.html?study=bauhaus-layout",
+      "cue": "Compare the left edge of the type with the geometric grid on the right."
     },
     {
       "id": "brutal-button",
@@ -2724,7 +2841,9 @@
       "watch": "Original CSS button states.",
       "order": 58,
       "kind": "Original study",
-      "official": "https://www.neobrutalism.dev/docs"
+      "official": "https://www.neobrutalism.dev/docs",
+      "url": "index.html?study=brutal-button",
+      "cue": "Press and release to see the face of the button meet its shadow."
     },
     {
       "id": "gsap-stagger",
@@ -2739,7 +2858,9 @@
       "watch": "Runs GSAP; press Replay to inspect timing.",
       "order": 59,
       "kind": "Runs GSAP",
-      "official": "https://demos.gsap.com/plugin/scrolltrigger/"
+      "official": "https://demos.gsap.com/plugin/scrolltrigger/",
+      "url": "index.html?study=gsap-stagger",
+      "cue": "Replay the sequence. Follow one tile through entrance, lift and landing."
     },
     {
       "id": "pinned-story",
@@ -2754,7 +2875,10 @@
       "watch": "Open the full scroll lab for the real ScrollTrigger implementation.",
       "order": 60,
       "kind": "Original study",
-      "official": "https://demos.gsap.com/plugin/scrolltrigger/"
+      "official": "https://demos.gsap.com/plugin/scrolltrigger/",
+      "url": "index.html?study=pinned-story",
+      "cue": "Scroll inside the story. The object stays fixed as the chapter changes.",
+      "lab": "scroll-lab.html"
     },
     {
       "id": "horizontal-scroll",
@@ -2769,7 +2893,10 @@
       "watch": "Actual GSAP demonstration in the full scroll lab.",
       "order": 61,
       "kind": "Original study",
-      "official": "https://webflow.com/made-in-webflow/website/webflow-gsap-basics"
+      "official": "https://webflow.com/made-in-webflow/website/webflow-gsap-basics",
+      "url": "index.html?study=horizontal-scroll",
+      "cue": "Scroll down inside the collection to move the artwork sideways.",
+      "lab": "scroll-lab.html#horizontal"
     },
     {
       "id": "lenis-flow",
@@ -2784,7 +2911,10 @@
       "watch": "Runs Lenis in the full lab; smoothing does not create the animations.",
       "order": 62,
       "kind": "Original study",
-      "official": "https://lenis.dev/showcase"
+      "official": "https://lenis.dev/showcase",
+      "url": "index.html?study=lenis-flow",
+      "cue": "Scroll inside the frame, enable Lenis and repeat. Compare how each scroll comes to rest.",
+      "lab": "scroll-lab.html"
     },
     {
       "id": "page-shutter",
@@ -2799,7 +2929,10 @@
       "watch": "Runs Barba + GSAP in the full transition demo; not a React router.",
       "order": 63,
       "kind": "Original study",
-      "official": "https://barba.js.org/showcase/"
+      "official": "https://barba.js.org/showcase/",
+      "url": "index.html?study=page-shutter",
+      "cue": "Enter the next scene, then follow the return link. Watch when the page changes behind the shutter.",
+      "lab": "transitions/a.html"
     },
     {
       "id": "osmo-stack",
@@ -2814,7 +2947,10 @@
       "watch": "Original study. Osmo premium resources cannot be redistributed.",
       "order": 64,
       "kind": "Original study",
-      "official": "https://www.osmo.supply/collection"
+      "official": "https://www.osmo.supply/collection",
+      "url": "index.html?study=osmo-stack",
+      "cue": "Select the front card repeatedly to cycle the chapters and expose the next layer.",
+      "lab": "scroll-lab.html#stack"
     },
     {
       "id": "codrops-experiment",
@@ -2829,7 +2965,9 @@
       "watch": "Original DOM trail. Follow a specific Codrops tutorial for production.",
       "order": 65,
       "kind": "Original study",
-      "official": "https://tympanus.net/codrops/category/tutorials/"
+      "official": "https://tympanus.net/codrops/category/tutorials/",
+      "url": "index.html?study=codrops-experiment",
+      "cue": "Sweep in a curve across the field. Watch the cards fan out and disappear in order."
     },
     {
       "id": "3d-sculpture",
@@ -2844,7 +2982,9 @@
       "watch": "Original procedural model; not a Lusion asset or implementation.",
       "order": 66,
       "kind": "Runs Three.js",
-      "official": "https://labs.lusion.co/"
+      "official": "https://labs.lusion.co/",
+      "url": "index.html?study=3d-sculpture",
+      "cue": "Move across the form. Watch the rim light separate overlapping curves."
     },
     {
       "id": "playful-world",
@@ -2859,7 +2999,9 @@
       "watch": "Original Three.js town with selectable plots, building controls and orthographic projection.",
       "order": 67,
       "kind": "Runs Three.js",
-      "official": "https://bruno-simon.com/"
+      "official": "https://bruno-simon.com/",
+      "url": "index.html?study=playful-world",
+      "cue": "Select an empty plot, drag to orbit the town, then reset the layout."
     },
     {
       "id": "cinematic-chapters",
@@ -2874,7 +3016,10 @@
       "watch": "This preview runs the actual three-chapter journey. Use Next or open the full-page demo for camera travel. Original Three.js geometry; no source footage is reused.",
       "order": 68,
       "kind": "Runs Three.js",
-      "official": "https://souradip.com/"
+      "official": "https://souradip.com/",
+      "url": "index.html?study=cinematic-chapters",
+      "cue": "Advance a chapter and return. Watch the camera move between installations.",
+      "lab": "journey.html"
     },
     {
       "id": "tabler-explorer",
@@ -2889,7 +3034,10 @@
       "watch": "Runs the actual MIT-licensed Tabler SVGs. Open the full explorer for all 6,238 icons.",
       "order": 69,
       "kind": "Runs Tabler SVGs",
-      "official": "https://tabler.io/icons"
+      "official": "https://tabler.io/icons",
+      "url": "index.html?study=tabler-explorer",
+      "cue": "Search for “home”, compare filled and outline variants, then inspect the SVG.",
+      "lab": "icons.html"
     },
     {
       "id": "helmet-hover",
@@ -2904,7 +3052,9 @@
       "watch": "Original procedural helmet and hover shader, not Lando’s model, photos, branding or source code. Lock reveal and Show full work with keyboard and touch.",
       "order": 70,
       "kind": "Runs Three.js",
-      "official": "https://landonorris.com/"
+      "official": "https://landonorris.com/",
+      "url": "index.html?study=helmet-hover",
+      "cue": "Move over the mesh and compare the revealed material with the full helmet."
     },
     {
       "id": "rb-aurora",
@@ -2920,7 +3070,10 @@
       "order": 71,
       "kind": "Runs React Bits",
       "official": "https://reactbits.dev/backgrounds/aurora",
-      "previewImage": "assets/previews/rb-aurora.jpg"
+      "previewImage": "assets/previews/rb-aurora.jpg",
+      "url": "index.html?study=rb-aurora",
+      "cue": "Trace the edge of the light curtain as the bands drift across one another.",
+      "lab": "react-bits.html?demo=aurora"
     },
     {
       "id": "rb-silk",
@@ -2936,7 +3089,10 @@
       "order": 72,
       "kind": "Runs React Bits",
       "official": "https://reactbits.dev/backgrounds/silk",
-      "previewImage": "assets/previews/rb-silk.jpg"
+      "previewImage": "assets/previews/rb-silk.jpg",
+      "url": "index.html?study=rb-silk",
+      "cue": "Follow the changing highlights along one fold of the fabric.",
+      "lab": "react-bits.html?demo=silk"
     },
     {
       "id": "rb-orb",
@@ -2952,7 +3108,10 @@
       "order": 73,
       "kind": "Runs React Bits",
       "official": "https://reactbits.dev/backgrounds/orb",
-      "previewImage": "assets/previews/rb-orb.jpg"
+      "previewImage": "assets/previews/rb-orb.jpg",
+      "url": "index.html?study=rb-orb",
+      "cue": "Hover over the rim, then leave it. Watch the glow and distortion settle.",
+      "lab": "react-bits.html?demo=orb"
     },
     {
       "id": "rb-blur-text",
@@ -2968,7 +3127,10 @@
       "order": 74,
       "kind": "Runs React Bits",
       "official": "https://reactbits.dev/text-animations/blur-text",
-      "previewImage": "assets/previews/rb-blur-text.jpg"
+      "previewImage": "assets/previews/rb-blur-text.jpg",
+      "url": "index.html?study=rb-blur-text",
+      "cue": "Restart the study and follow the words as each comes into focus.",
+      "lab": "react-bits.html?demo=blur-text"
     },
     {
       "id": "rb-rotating-text",
@@ -2984,7 +3146,10 @@
       "order": 75,
       "kind": "Runs React Bits",
       "official": "https://reactbits.dev/text-animations/rotating-text",
-      "previewImage": "assets/previews/rb-rotating-text.jpg"
+      "previewImage": "assets/previews/rb-rotating-text.jpg",
+      "url": "index.html?study=rb-rotating-text",
+      "cue": "Watch the changing word and the surrounding baseline across a full cycle.",
+      "lab": "react-bits.html?demo=rotating-text"
     },
     {
       "id": "rb-tilted-card",
@@ -3000,7 +3165,10 @@
       "order": 76,
       "kind": "Runs React Bits",
       "official": "https://reactbits.dev/components/tilted-card",
-      "previewImage": "assets/previews/rb-tilted-card.jpg"
+      "previewImage": "assets/previews/rb-tilted-card.jpg",
+      "url": "index.html?study=rb-tilted-card",
+      "cue": "Move between opposite corners to compare the tilt and spring return.",
+      "lab": "react-bits.html?demo=tilted-card"
     },
     {
       "id": "rb-glass-icons",
@@ -3016,7 +3184,10 @@
       "order": 77,
       "kind": "Runs React Bits",
       "official": "https://reactbits.dev/components/glass-icons",
-      "previewImage": "assets/previews/rb-glass-icons.jpg"
+      "previewImage": "assets/previews/rb-glass-icons.jpg",
+      "url": "index.html?study=rb-glass-icons",
+      "cue": "Hover over the icons and watch each frosted face separate from its coloured backing.",
+      "lab": "react-bits.html?demo=glass-icons"
     },
     {
       "id": "rb-pixel-transition",
@@ -3032,7 +3203,10 @@
       "order": 78,
       "kind": "Runs React Bits",
       "official": "https://reactbits.dev/animations/pixel-transition",
-      "previewImage": "assets/previews/rb-pixel-transition.jpg"
+      "previewImage": "assets/previews/rb-pixel-transition.jpg",
+      "url": "index.html?study=rb-pixel-transition",
+      "cue": "Move onto and off the artwork to reveal both scenes through the pixel grid.",
+      "lab": "react-bits.html?demo=pixel-transition"
     },
     {
       "id": "sc-workspace",
@@ -3048,7 +3222,10 @@
       "order": 79,
       "kind": "Runs shadcn/ui",
       "official": "https://ui.shadcn.com/docs/components/resizable",
-      "previewImage": "assets/previews/sc-workspace.jpg"
+      "previewImage": "assets/previews/sc-workspace.jpg",
+      "url": "index.html?study=sc-workspace",
+      "cue": "Drag a divider or focus it and use arrow keys to resize the panes.",
+      "lab": "shadcn.html?demo=workspace"
     },
     {
       "id": "sc-animated-tabs",
@@ -3064,7 +3241,10 @@
       "order": 80,
       "kind": "Runs Animate UI",
       "official": "https://animate-ui.com/docs/components/radix/tabs",
-      "previewImage": "assets/previews/sc-animated-tabs.jpg"
+      "previewImage": "assets/previews/sc-animated-tabs.jpg",
+      "url": "index.html?study=sc-animated-tabs",
+      "cue": "Switch tabs and watch the highlight slide as the panel changes height.",
+      "lab": "shadcn.html?demo=animated-tabs"
     },
     {
       "id": "sc-comparison",
@@ -3080,7 +3260,10 @@
       "order": 81,
       "kind": "Runs Kibo UI",
       "official": "https://www.kibo-ui.com/components/comparison",
-      "previewImage": "assets/previews/sc-comparison.jpg"
+      "previewImage": "assets/previews/sc-comparison.jpg",
+      "url": "index.html?study=sc-comparison",
+      "cue": "Drag the divider across the artwork to compare the same details on each side.",
+      "lab": "shadcn.html?demo=comparison"
     },
     {
       "id": "sc-themes",
@@ -3096,7 +3279,10 @@
       "order": 82,
       "kind": "Uses tweakcn tokens",
       "official": "https://tweakcn.com/",
-      "previewImage": "assets/previews/sc-themes.jpg"
+      "previewImage": "assets/previews/sc-themes.jpg",
+      "url": "index.html?study=sc-themes",
+      "cue": "Choose two themes and compare type, borders and control shapes on the same card.",
+      "lab": "shadcn.html?demo=themes"
     },
     {
       "id": "paper-neuro-noise",
@@ -3111,7 +3297,10 @@
       "watch": "Runs the actual Paper Neuro Noise shader from pinned package 0.0.81, with four official presets. WebGL2 required; headline and controls are original.",
       "order": 83,
       "kind": "Runs Paper Shaders",
-      "official": "https://shaders.paper.design/neuro-noise"
+      "official": "https://shaders.paper.design/neuro-noise",
+      "url": "index.html?study=paper-neuro-noise",
+      "cue": "Switch from Default to Bloodstream and Ghost. Compare the density and glow of the threads.",
+      "lab": "neuro-noise.html"
     },
     {
       "id": "componentry-hover",
@@ -3127,7 +3316,10 @@
       "order": 84,
       "kind": "Runs Componentry",
       "official": "https://componentry.dev/docs/components/hover-transition",
-      "previewImage": "assets/previews/cr-hover.jpg"
+      "previewImage": "assets/previews/cr-hover.jpg",
+      "url": "index.html?study=componentry-hover",
+      "cue": "Hover over the target, then move away. Open the playground to change direction and timing.",
+      "lab": "componentry.html?demo=hover"
     },
     {
       "id": "componentry-circuit",
@@ -3143,7 +3335,10 @@
       "order": 85,
       "kind": "Runs Componentry",
       "official": "https://componentry.dev/docs/components/circuit-board",
-      "previewImage": "assets/previews/cr-circuit.jpg"
+      "previewImage": "assets/previews/cr-circuit.jpg",
+      "url": "index.html?study=componentry-circuit",
+      "cue": "Follow a pulse along the circuit from one labelled node to the next.",
+      "lab": "componentry.html?demo=circuit"
     },
     {
       "id": "componentry-scroll",
@@ -3159,7 +3354,10 @@
       "order": 86,
       "kind": "Runs Componentry",
       "official": "https://componentry.dev/docs/components/scroll-choreography",
-      "previewImage": "assets/previews/cr-scroll.jpg"
+      "previewImage": "assets/previews/cr-scroll.jpg",
+      "url": "index.html?study=componentry-scroll",
+      "cue": "Scroll through the full demo to see four images stack and expand into a hero.",
+      "lab": "componentry.html?demo=scroll"
     },
     {
       "id": "shadergradient-scroll",
@@ -3175,7 +3373,10 @@
       "order": 87,
       "kind": "Runs Shader Gradient",
       "official": "https://shadergradient.co/",
-      "previewImage": "assets/previews/sg-scroll.jpg"
+      "previewImage": "assets/previews/sg-scroll.jpg",
+      "url": "index.html?study=shadergradient-scroll",
+      "cue": "Scroll through the full demo and match the colour changes to each text reveal.",
+      "lab": "shadergradient-scroll.html"
     },
     {
       "id": "dp-newsprint",
@@ -3191,7 +3392,10 @@
       "order": 88,
       "kind": "Original study",
       "official": "https://www.designprompts.dev/newsprint",
-      "previewImage": "assets/previews/dp-newsprint.jpg"
+      "previewImage": "assets/previews/dp-newsprint.jpg",
+      "url": "index.html?study=dp-newsprint",
+      "cue": "Open the full page, filter a section and select a headline to read the story.",
+      "lab": "design-prompts.html?demo=newsprint"
     },
     {
       "id": "dp-swiss",
@@ -3207,7 +3411,10 @@
       "order": 89,
       "kind": "Original study",
       "official": "https://www.designprompts.dev/swiss-minimalist",
-      "previewImage": "assets/previews/dp-swiss.jpg"
+      "previewImage": "assets/previews/dp-swiss.jpg",
+      "url": "index.html?study=dp-swiss",
+      "cue": "Open the full page and switch between list and grid. Compare the alignment of titles and numbers.",
+      "lab": "design-prompts.html?demo=swiss"
     },
     {
       "id": "dp-botanical",
@@ -3223,7 +3430,10 @@
       "order": 90,
       "kind": "Original study",
       "official": "https://www.designprompts.dev/botanical",
-      "previewImage": "assets/previews/dp-botanical.jpg"
+      "previewImage": "assets/previews/dp-botanical.jpg",
+      "url": "index.html?study=dp-botanical",
+      "cue": "Open the full page, choose another specimen and expand its care notes.",
+      "lab": "design-prompts.html?demo=botanical"
     },
     {
       "id": "dp-maximalism",
@@ -3239,7 +3449,10 @@
       "order": 91,
       "kind": "Original study",
       "official": "https://www.designprompts.dev/maximalism",
-      "previewImage": "assets/previews/dp-maximalism.jpg"
+      "previewImage": "assets/previews/dp-maximalism.jpg",
+      "url": "index.html?study=dp-maximalism",
+      "cue": "Open the full page and remix the colours. Follow the overlapping posters as you move.",
+      "lab": "design-prompts.html?demo=maximalism"
     },
     {
       "id": "sk-impeccable",
@@ -3255,7 +3468,10 @@
       "order": 92,
       "kind": "Original study",
       "official": "https://github.com/pbakaus/impeccable",
-      "previewImage": "assets/previews/sk-impeccable.jpg"
+      "previewImage": "assets/previews/sk-impeccable.jpg",
+      "url": "index.html?study=sk-impeccable",
+      "cue": "Open the comparison lab and switch to the baseline. Compare spacing and action priority.",
+      "lab": "skills.html?mode=impeccable"
     },
     {
       "id": "sk-taste",
@@ -3271,7 +3487,10 @@
       "order": 93,
       "kind": "Original study",
       "official": "https://github.com/Leonxlnx/taste-skill",
-      "previewImage": "assets/previews/sk-taste.jpg"
+      "previewImage": "assets/previews/sk-taste.jpg",
+      "url": "index.html?study=sk-taste",
+      "cue": "Compare the subject size, image crop and colour blocks with the baseline in the lab.",
+      "lab": "skills.html?mode=taste"
     },
     {
       "id": "sk-awesome",
@@ -3287,7 +3506,10 @@
       "order": 94,
       "kind": "Original study",
       "official": "https://github.com/bergside/awesome-design-skills/tree/main/skills/editorial",
-      "previewImage": "assets/previews/sk-awesome.jpg"
+      "previewImage": "assets/previews/sk-awesome.jpg",
+      "url": "index.html?study=sk-awesome",
+      "cue": "Compare the headline scale, column rhythm and captions with the baseline in the lab.",
+      "lab": "skills.html?mode=awesome"
     },
     {
       "id": "te-blur",
@@ -3302,7 +3524,9 @@
       "watch": "Actual Motion-Primitives TextEffect at 120f64f. Original typography and scroll controller; line reveal uses custom variants. Both entry and exit follow the active chapter. Reduced motion shows static text.",
       "order": 95,
       "kind": "Runs Motion-Primitives",
-      "official": "https://motion-primitives.com/docs/text-effect"
+      "official": "https://motion-primitives.com/docs/text-effect",
+      "url": "index.html?study=te-blur",
+      "cue": "Watch each word rise and sharpen, then soften as the next line enters."
     },
     {
       "id": "te-lines",
@@ -3317,7 +3541,9 @@
       "watch": "Actual Motion-Primitives TextEffect at 120f64f. Original typography and scroll controller; line reveal uses custom variants. Both entry and exit follow the active chapter. Reduced motion shows static text.",
       "order": 96,
       "kind": "Runs Motion-Primitives",
-      "official": "https://motion-primitives.com/docs/text-effect"
+      "official": "https://motion-primitives.com/docs/text-effect",
+      "url": "index.html?study=te-lines",
+      "cue": "Follow the bottom edge of the frame as each line rises through it."
     },
     {
       "id": "te-letters",
@@ -3332,7 +3558,9 @@
       "watch": "Actual Motion-Primitives TextEffect at 120f64f. Original typography and scroll controller; line reveal uses custom variants. Both entry and exit follow the active chapter. Reduced motion shows static text.",
       "order": 97,
       "kind": "Runs Motion-Primitives",
-      "official": "https://motion-primitives.com/docs/text-effect"
+      "official": "https://motion-primitives.com/docs/text-effect",
+      "url": "index.html?study=te-letters",
+      "cue": "Watch adjacent letters sharpen in sequence before the whole headline holds still."
     },
     {
       "id": "im-reveal",
@@ -3347,7 +3575,9 @@
       "watch": "Original native Web Animations study with local artwork; no external image requests. Scroll activates chapters rather than scrubbing the animation. Reduced motion switches instantly.",
       "order": 98,
       "kind": "Original study",
-      "official": "https://motion.dev/examples/react-layout-animation"
+      "official": "https://motion.dev/examples/react-layout-animation",
+      "url": "index.html?study=im-reveal",
+      "cue": "Follow the rising edge of the next image while the previous image slides away."
     },
     {
       "id": "im-fade",
@@ -3362,7 +3592,9 @@
       "watch": "Original native Web Animations study with local artwork; no external image requests. Scroll activates chapters rather than scrubbing the animation. Reduced motion switches instantly.",
       "order": 99,
       "kind": "Original study",
-      "official": "https://motion.dev/examples/react-layout-animation"
+      "official": "https://motion.dev/examples/react-layout-animation",
+      "url": "index.html?study=im-fade",
+      "cue": "Watch the centre of the artwork through the dissolve and subtle zoom."
     },
     {
       "id": "im-push",
@@ -3377,7 +3609,9 @@
       "watch": "Original native Web Animations study with local artwork; no external image requests. Scroll activates chapters rather than scrubbing the animation. Reduced motion switches instantly.",
       "order": 100,
       "kind": "Original study",
-      "official": "https://motion.dev/examples/react-layout-animation"
+      "official": "https://motion.dev/examples/react-layout-animation",
+      "url": "index.html?study=im-push",
+      "cue": "Compare the shared edge of the two images as they travel horizontally."
     },
     {
       "id": "su-expand",
@@ -3393,7 +3627,10 @@
       "effect": "su-expand",
       "category": "Components",
       "order": 101,
-      "previewImage": "assets/previews/su-expand.jpg"
+      "previewImage": "assets/previews/su-expand.jpg",
+      "url": "index.html?study=su-expand",
+      "cue": "Move between strips to expand one artwork while its neighbours contract.",
+      "lab": "interactions.html?demo=su-expand"
     },
     {
       "id": "su-blur",
@@ -3409,7 +3646,10 @@
       "effect": "su-blur",
       "category": "Components",
       "order": 102,
-      "previewImage": "assets/previews/su-blur.jpg"
+      "previewImage": "assets/previews/su-blur.jpg",
+      "url": "index.html?study=su-blur",
+      "cue": "Scroll inside the artwork. Compare the sharp centre with the softened edges.",
+      "lab": "interactions.html?demo=su-blur"
     },
     {
       "id": "su-caret",
@@ -3425,7 +3665,10 @@
       "effect": "su-caret",
       "category": "Components",
       "order": 103,
-      "previewImage": "assets/previews/su-caret.jpg"
+      "previewImage": "assets/previews/su-caret.jpg",
+      "url": "index.html?study=su-caret",
+      "cue": "Type into the field and move through the text with the arrow keys to test the caret.",
+      "lab": "interactions.html?demo=su-caret"
     },
     {
       "id": "am-spread",
@@ -3441,7 +3684,10 @@
       "effect": "am-spread",
       "category": "Components",
       "order": 104,
-      "previewImage": "assets/previews/am-spread.jpg"
+      "previewImage": "assets/previews/am-spread.jpg",
+      "url": "index.html?study=am-spread",
+      "cue": "Move over the stack and watch the individual cards fan out and settle.",
+      "lab": "interactions.html?demo=am-spread"
     },
     {
       "id": "tx-clip",
@@ -3457,7 +3703,10 @@
       "official": "https://gsap.com/docs/v3/GSAP/Timeline/",
       "effect": "tx-clip",
       "order": 105,
-      "previewImage": "assets/previews/tx-clip.jpg"
+      "previewImage": "assets/previews/tx-clip.jpg",
+      "url": "index.html?study=tx-clip",
+      "cue": "Select a point in the scene to start the circular reveal from that position.",
+      "lab": "transition-studies.html?demo=tx-clip"
     },
     {
       "id": "tx-zoom",
@@ -3473,7 +3722,10 @@
       "official": "https://gsap.com/docs/v3/GSAP/Timeline/",
       "effect": "tx-zoom",
       "order": 106,
-      "previewImage": "assets/previews/tx-zoom.jpg"
+      "previewImage": "assets/previews/tx-zoom.jpg",
+      "url": "index.html?study=tx-zoom",
+      "cue": "Replay the zoom and follow the opening as it fills the frame.",
+      "lab": "transition-studies.html?demo=tx-zoom"
     },
     {
       "id": "su-icons",
@@ -3489,7 +3741,10 @@
       "style": "",
       "effect": "su-icons",
       "order": 107,
-      "previewImage": "assets/previews/su-icons.jpg"
+      "previewImage": "assets/previews/su-icons.jpg",
+      "url": "index.html?study=su-icons",
+      "cue": "Activate the arrow, menu and volume controls to compare their state changes.",
+      "lab": "interactions.html?demo=su-icons"
     },
     {
       "id": "su-preloader",
@@ -3505,7 +3760,10 @@
       "style": "",
       "effect": "su-preloader",
       "order": 108,
-      "previewImage": "assets/previews/su-preloader.jpg"
+      "previewImage": "assets/previews/su-preloader.jpg",
+      "url": "index.html?study=su-preloader",
+      "cue": "Restart the study and watch the staggered panels lift off the artwork.",
+      "lab": "interactions.html?demo=su-preloader"
     },
     {
       "id": "su-follow",
@@ -3521,7 +3779,10 @@
       "style": "",
       "effect": "su-follow",
       "order": 109,
-      "previewImage": "assets/previews/su-follow.jpg"
+      "previewImage": "assets/previews/su-follow.jpg",
+      "url": "index.html?study=su-follow",
+      "cue": "Scroll inside the scene to draw the route, then reverse to retrace it.",
+      "lab": "interactions.html?demo=su-follow"
     },
     {
       "id": "su-text-scroll",
@@ -3537,7 +3798,10 @@
       "style": "kinetic",
       "effect": "su-text-scroll",
       "order": 110,
-      "previewImage": "assets/previews/su-text-scroll.jpg"
+      "previewImage": "assets/previews/su-text-scroll.jpg",
+      "url": "index.html?study=su-text-scroll",
+      "cue": "Scroll through the letters and watch their rotations converge on a shared baseline.",
+      "lab": "interactions.html?demo=su-text-scroll"
     }
   ],
   "inspirations": [
